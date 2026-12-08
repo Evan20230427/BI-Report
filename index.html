@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2027 商業智慧（BI）與商業 AI 應用十大趨勢研究報告</title>
+  <title>2027 商業智慧文件 AI 應用五大趨勢深度報告</title>
 
   <!-- Fonts: Inter + Noto Sans TC + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,17 +23,17 @@
           },
           colors: {
             brand: {
-              50: '#eef9fb',
-              100: '#d5f0f5',
-              200: '#afe1eb',
-              300: '#78cbdc',
-              400: '#39adc5',
-              500: '#1d90aa',
-              600: '#19738e',
-              700: '#1a5d74',
-              800: '#1c4d60',
-              900: '#1b4152',
-              950: '#0d2936',
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#172554',
+              950: '#0b1536',
             }
           }
         }
@@ -49,7 +49,6 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <style>
-    /* Custom subtle scrollbar & Mermaid SVG responsiveness */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
@@ -66,7 +65,6 @@
       -webkit-backdrop-filter: blur(12px);
     }
 
-    /* Hide scrollbar for horizontal nav pills on mobile */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
@@ -78,35 +76,35 @@
     <div id="reading-progress" class="h-full bg-gradient-to-r from-brand-500 via-cyan-400 to-emerald-400 w-0 transition-all duration-100"></div>
   </div>
 
-  <!-- Sticky Top Navigation -->
+  <!-- Sticky Navigation Header -->
   <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 glass-card">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 gap-4">
-        <!-- Brand Logo / Title -->
+        <!-- Brand Logo -->
         <a href="#top" class="flex items-center gap-2.5 group shrink-0">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-emerald-500 flex items-center justify-center text-white shadow-md shadow-brand-600/20 group-hover:scale-105 transition-transform">
-            <i data-lucide="cpu" class="w-5 h-5"></i>
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-cyan-500 flex items-center justify-center text-white shadow-md shadow-brand-600/20 group-hover:scale-105 transition-transform">
+            <i data-lucide="file-search-2" class="w-5 h-5"></i>
           </div>
           <div class="leading-tight">
-            <div class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">2027 BI &amp; 商業 AI 趨勢</div>
-            <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">深度研究報告｜互動決策儀表板</div>
+            <div class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">2027 智慧文件 AI 五大趨勢</div>
+            <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">IDP 數據基準與投資決策分析</div>
           </div>
         </a>
 
-        <!-- Desktop Nav Links -->
+        <!-- Desktop Navigation -->
         <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
-          <a href="#executive-summary" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">執行摘要</a>
-          <a href="#data-dashboard" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">互動數據圖表</a>
-          <a href="#architecture" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Mermaid 架構與流程</a>
-          <a href="#top-trends" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">十大趨勢詳解</a>
-          <a href="#comparison-matrix" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">比較矩陣</a>
-          <a href="#roadmap" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">實施路線圖</a>
-          <a href="#risks" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">風險與治理</a>
+          <a href="#overview" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">市場全貌</a>
+          <a href="#analytics" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">互動數據圖表</a>
+          <a href="#finops-sim" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">FinOps 試算</a>
+          <a href="#trends" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">五大趨勢詳解</a>
+          <a href="#mermaid-section" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Mermaid 架構</a>
+          <a href="#matrices" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">選型與合規矩陣</a>
+          <a href="#playbook" class="px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">五步落地清單</a>
         </nav>
 
-        <!-- Actions -->
+        <!-- Theme & Mobile Menu Controls -->
         <div class="flex items-center gap-2">
-          <button id="theme-toggle" type="button" aria-label="切換深淺色主題" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
+          <button id="theme-toggle" type="button" aria-label="切換深淺色模式" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
             <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
             <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
           </button>
@@ -117,292 +115,384 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
-      <a href="#executive-summary" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">執行摘要</a>
-      <a href="#data-dashboard" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">互動數據圖表</a>
-      <a href="#architecture" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Mermaid 架構與流程</a>
-      <a href="#top-trends" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">十大趨勢詳解</a>
-      <a href="#comparison-matrix" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">比較矩陣</a>
-      <a href="#roadmap" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">實施路線圖</a>
-      <a href="#risks" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">風險與治理</a>
+      <a href="#overview" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">市場全貌</a>
+      <a href="#analytics" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">互動數據圖表</a>
+      <a href="#finops-sim" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">FinOps 推論成本試算</a>
+      <a href="#trends" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">五大趨勢詳解</a>
+      <a href="#mermaid-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Mermaid 架構與流程</a>
+      <a href="#matrices" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">選型與合規矩陣</a>
+      <a href="#playbook" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">五步落地清單</a>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section id="top" class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-brand-950 to-slate-900 text-white">
-    <!-- Decorative Grid & Glow -->
-    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.25) 1px, transparent 0); background-size: 28px 28px;"></div>
+  <section id="top" class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-brand-950 to-slate-900 text-white">
+    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.28) 1px, transparent 0); background-size: 26px 26px;"></div>
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-500/25 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
       <div class="flex flex-wrap items-center gap-2.5 mb-6">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/20 text-brand-200 border border-brand-400/30">
-          <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
-          研究基準日：2026 年 12 月 8 日
+          <i data-lucide="calendar-clock" class="w-3.5 h-3.5"></i>
+          資料基準：截至 2026 年第四季公開實證
         </span>
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
-          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
-          嚴格區分：歷史實績 / 機構預測 / 研究推估
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/30">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>
+          Gartner IDP 獨立魔力象限第二年
         </span>
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight max-w-4xl">
-        2027 商業智慧（BI）與商業 AI 應用<span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-emerald-300">十大趨勢研究報告</span>
+        2027 商業智慧文件 AI 應用<span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-emerald-300">五大趨勢深度報告</span>
       </h1>
 
       <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
-        BI 正從「提供資訊」走向「理解企業脈絡、提出決策並協助執行」；AI 競爭焦點亦由「模型能力競賽」轉向「企業系統能力競賽」——結合可治理資料、統一語意層、即時串流、可觀測 Agent 與 AI FinOps，方能將投資轉化為真實 EBIT 成長。
+        企業智慧文件處理（IDP）正從傳統 OCR 與單點欄位擷取工具，躍升為驅動核心營運的「智慧推理與治理中樞」。面對逾 40% 代理式專案取消警訊、歐盟 AI 法案 2027 年底合規大限與 500 倍推論成本落差，本報告以實證基準為 CIO 與 CFO 提供 2027 年架構藍圖與投資決策依據。
       </p>
 
-      <!-- Hero KPI Cards -->
+      <!-- Hero 4 KPI Cards -->
       <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <!-- KPI 1 -->
         <div class="rounded-2xl bg-white/10 border border-white/15 p-5 glass-card hover:bg-white/15 transition-colors">
           <div class="flex items-center justify-between text-xs font-medium text-cyan-200 mb-2">
-            <span>2027 全球 AI 總支出</span>
-            <span class="px-2 py-0.5 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-[10px]">機構預測</span>
+            <span>2026 全球核心 IDP 規模</span>
+            <span class="px-2 py-0.5 rounded-full bg-cyan-500/20 border border-cyan-400/30 text-[10px]">機構共識</span>
           </div>
-          <div class="text-3xl font-extrabold font-mono tracking-tight text-white">US$4.05 兆</div>
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono tracking-tight text-white">$3.0B – $4.31B</div>
           <div class="mt-1.5 text-xs text-slate-300 flex items-center gap-1">
             <i data-lucide="trending-up" class="w-3.5 h-3.5 text-emerald-400"></i>
-            年增約 47.5%（2026 約 $2.746 兆）
+            CAGR 16.45%–33.8%｜亞太領跑
           </div>
-          <div class="mt-2 text-[11px] text-slate-400">來源：Gartner 2026 年 11 月預測</div>
+          <div class="mt-2 text-[11px] text-slate-400">廣義生態系估達 $13.33B（FBI）</div>
         </div>
 
-        <!-- KPI 2 -->
         <div class="rounded-2xl bg-white/10 border border-white/15 p-5 glass-card hover:bg-white/15 transition-colors">
-          <div class="flex items-center justify-between text-xs font-medium text-emerald-200 mb-2">
-            <span>AI Agents &amp; Assistants</span>
-            <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-[10px]">機構預測</span>
+          <div class="flex items-center justify-between text-xs font-medium text-rose-200 mb-2">
+            <span>2027 代理專案取消預警</span>
+            <span class="px-2 py-0.5 rounded-full bg-rose-500/20 border border-rose-400/30 text-[10px]">治理分水嶺</span>
           </div>
-          <div class="text-3xl font-extrabold font-mono tracking-tight text-white">US$670 億</div>
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono tracking-tight text-white">&gt;40% / 20%</div>
           <div class="mt-1.5 text-xs text-slate-300 flex items-center gap-1">
-            <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-300"></i>
-            較 2026 ($300 億) 翻倍；1/3 採多代理
+            <i data-lucide="alert-octagon" class="w-3.5 h-3.5 text-rose-400"></i>
+            Gartner 估取消逾 40%｜Forrester 估回撤 20%
           </div>
-          <div class="mt-2 text-[11px] text-slate-400">警訊：逾 40% 專案 2027 底前可能取消</div>
+          <div class="mt-2 text-[11px] text-slate-400">語意上下文平台：準確率 +80% / 算力 -60%</div>
         </div>
 
-        <!-- KPI 3 -->
         <div class="rounded-2xl bg-white/10 border border-white/15 p-5 glass-card hover:bg-white/15 transition-colors">
           <div class="flex items-center justify-between text-xs font-medium text-amber-200 mb-2">
-            <span>企業 EBIT 正面影響</span>
-            <span class="px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-[10px]">調查實績</span>
+            <span>解析每千頁成本落差</span>
+            <span class="px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/30 text-[10px]">AI FinOps</span>
           </div>
-          <div class="text-3xl font-extrabold font-mono tracking-tight text-white">37%</div>
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono tracking-tight text-white">500x 價差</div>
           <div class="mt-1.5 text-xs text-slate-300 flex items-center gap-1">
-            <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-amber-300"></i>
-            20% 企業已因營運成本限制 AI 使用
+            <i data-lucide="coins" class="w-3.5 h-3.5 text-amber-300"></i>
+            自建視覺索引 $0.04 vs 高階代理 $20.00
           </div>
-          <div class="mt-2 text-[11px] text-slate-400">來源：McKinsey State of AI 2026</div>
+          <div class="mt-2 text-[11px] text-slate-400">模型推論占企業 AI 預算 34.2% 居冠</div>
         </div>
 
-        <!-- KPI 4 -->
         <div class="rounded-2xl bg-white/10 border border-white/15 p-5 glass-card hover:bg-white/15 transition-colors">
-          <div class="flex items-center justify-between text-xs font-medium text-indigo-200 mb-2">
-            <span>台灣商業服務業採用率</span>
-            <span class="px-2 py-0.5 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-[10px]">歷史實績</span>
+          <div class="flex items-center justify-between text-xs font-medium text-emerald-200 mb-2">
+            <span>文件與後勤 AI 實證 ROI</span>
+            <span class="px-2 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-[10px]">快速變現</span>
           </div>
-          <div class="text-3xl font-extrabold font-mono tracking-tight text-white">35.8%</div>
+          <div class="text-2xl sm:text-3xl font-extrabold font-mono tracking-tight text-white">11.0 月 / 94%</div>
           <div class="mt-1.5 text-xs text-slate-300 flex items-center gap-1">
-            <i data-lucide="award" class="w-3.5 h-3.5 text-cyan-300"></i>
-            IMD 全球第 13｜企業採用第 10
+            <i data-lucide="badge-dollar-sign" class="w-3.5 h-3.5 text-emerald-400"></i>
+            合約智慧鎖定回收 9.2% 流失年營收
           </div>
-          <div class="mt-2 text-[11px] text-slate-400">AI 新十大建設四年投入逾 NT$1,300 億</div>
+          <div class="mt-2 text-[11px] text-slate-400">EU AI Act 高風險大限：2027/12/02</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Main Content Container -->
+  <!-- Main Content -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
 
-    <!-- SECTION 1: Executive Summary & Methodology -->
-    <section id="executive-summary" class="scroll-mt-24 space-y-8">
+    <!-- SECTION 1: Market Overview & Structural Shifts -->
+    <section id="overview" class="scroll-mt-24 space-y-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">01 / Executive Summary</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">執行摘要與研究口徑基準</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">01 / Market Landscape</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">全球 IDP 市場宏觀全貌與三大結構重組</h2>
         </div>
-        <div class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-800">
-          不補造缺失數據｜相同市場定義內比較
-        </div>
+        <span class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-800">
+          嚴格揭露：統計口徑差異與供應商自評偏誤
+        </span>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Main Synthesis -->
-        <div class="lg:col-span-2 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-5">
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <i data-lucide="compass" class="w-5 h-5 text-brand-600 dark:text-brand-400"></i>
-            從「個人生產力」邁向「可治理的商業系統」
-          </h3>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            截至 2026 年 12 月 8 日，企業 BI 與商業 AI 已跨越早期試驗階段。Gartner 2026 年 11 月最新預測將 2027 年全球 AI 支出由年初估計的 <strong>3.337 兆美元</strong>顯著上修至 <strong>4.05 兆美元</strong>，反映推論需求、資料中心投資與 AI 軟體嵌入速度遠超預期。其中 AI 基礎設施占 2.397 兆美元（約 59%）、AI 服務 7,460 億美元、AI 軟體 6,490 億美元、AI Agents 與 Assistants 達 670 億美元。
-          </p>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            同時，BI 正被「AI 原生分析」重新定義。IDC 顯示 2026 年全球核心 Data &amp; Analytics 軟體支出約 1,678 億美元（Data Warehouse/Lakehouse 占 542 億、BI 軟體 274 億），廣義資料與分析軟體支出至 2027 年可接近 3,400 億美元。Gartner 亦將 2026 年 D&amp;A 三大主軸定調為 <strong>AI Agents、Semantics 與平台融合</strong>。
-          </p>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 p-4 border border-slate-200/70 dark:border-slate-700/70">
-              <div class="text-xs font-bold text-brand-700 dark:text-brand-300 mb-1">全球採用與價值分化</div>
-              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                OECD 統計企業 AI 使用率由 2023 年 8.7% 升至 2025 年 20.2%（大型企業 52% vs 小型企業 17.4%）。McKinsey 指出 28% 企業 AI 預算已超 ICT 預算 10%，但僅 37% 見到 EBIT 正面貢獻。
-              </p>
-            </div>
-            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 p-4 border border-slate-200/70 dark:border-slate-700/70">
-              <div class="text-xs font-bold text-emerald-700 dark:text-emerald-300 mb-1">台灣市場現況</div>
-              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                商業服務業 35.8% 已使用 AI（高於 2025 年 31.9%），其中 12.7% 進入規模化應用、23.1% 處於導入階段。行政院核定「AI 新十大建設」預計四年投入逾新台幣 1,300 億元。
-              </p>
-            </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Shift 1 -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-cyan-100 dark:bg-cyan-900/40 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
+            <i data-lucide="globe-2" class="w-5 h-5"></i>
           </div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">區域動能東移：亞太增速奪冠</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            北美以 <strong>35.55%–38.6%</strong> 占比居最大市場；亞太區則一致位居全球增速之首（MRFR 估 18.25%、Mordor 19.75%、Straits 33.6%），由印度 UPI/KYC（21.50%–25.8% CAGR）、中國 21 億美元生成式 AI 投入、南韓數位新政 2.0 與星澳雲端補貼共同推升。
+          </p>
         </div>
 
-        <!-- Methodology Card -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between space-y-5">
-          <div>
-            <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-4">
-              <i data-lucide="book-open-check" class="w-5 h-5 text-emerald-600 dark:text-emerald-400"></i>
-              數據分類與研究方法
-            </h3>
-            <ul class="space-y-3.5 text-sm">
-              <li class="flex items-start gap-3">
-                <span class="shrink-0 mt-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300">歷史實績</span>
-                <span class="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">政府統計（OECD、經濟部、IMDA、數位產業署）、企業實際調查或已發生營運結果。</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <span class="shrink-0 mt-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300">機構預測</span>
-                <span class="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">Gartner（以 2026/11 最新版為主）、IDC 等權威機構明確發布的未來預測數值。</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <span class="shrink-0 mt-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">研究推估</span>
-                <span class="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">依公開 CAGR 或前後年度實績做算術延伸，明確標示，絕不混同為官方預測。</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <span class="shrink-0 mt-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300">未明確資料</span>
-                <span class="text-slate-600 dark:text-slate-300 text-xs leading-relaxed">凡公開權威來源缺乏單點數據者（如台灣語意層 ROI、多模態 BI 採用率），均誠實標示。</span>
-              </li>
-            </ul>
+        <!-- Shift 2 -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+            <i data-lucide="merge" class="w-5 h-5"></i>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
-            <strong>核心原則：</strong>不同市場定義（如 AI spending vs BI software）不可直接相加，本互動報告所有圖表均嚴格遵循同口徑對比。
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">產業整併與舊平台加速換代</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            前五大廠商（ABBYY 逾 16.2%、Tungsten、OpenText、UiPath、Microsoft）掌握 <strong>42.29%</strong> 市占。2026/05 Coupa 併購 Rossum 揭示單點新創併入應用套件；ABBYY 淘汰 FlexiCapture 轉向 Vantage，Microsoft 則整合至 Foundry 與 Azure Content Understanding。
+          </p>
+        </div>
+
+        <!-- Shift 3 -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+            <i data-lucide="cloud-cog" class="w-5 h-5"></i>
           </div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">公有雲主導、主權混合並行</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            雲端部署已占 <strong>54.0%–63.3%</strong> 需求（逾 21% CAGR），讓 SME（17.85% CAGR）得以按頁啟用；同時 Google Cloud 與 Microsoft 推出美歐多區域客製擷取器與地端容器（Local Read Container），滿足受監管產業「公有雲彈性＋在地合規」雙重訴求。
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: Interactive Data Dashboard -->
-    <section id="data-dashboard" class="scroll-mt-24 space-y-8">
+    <!-- SECTION 2: Interactive 6-Chart Data Dashboard -->
+    <section id="analytics" class="scroll-mt-24 space-y-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">02 / Interactive Analytics</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">互動式市場數據與關鍵指標儀表板</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">02 / Interactive Data &amp; Benchmarks</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">完整互動式數據圖表與技術基準儀表板</h2>
         </div>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">點擊各圖表上方分頁可即時切換視角，滑鼠懸停可檢視精確數據與口徑來源</p>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">點擊圖表右上角分頁切換多維度指標，滑鼠懸停檢視精確數值</p>
       </div>
 
-      <!-- Charts Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
 
-        <!-- Chart Card 1: Global AI Spending & Agents -->
+        <!-- CHART 1: Market Size & CAGR -->
         <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
-          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
             <div>
-              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300 mb-1">機構預測｜Gartner 2026/11</span>
-              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">全球 AI 支出與 Agents 爆發成長</h3>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-brand-100 text-brand-800 dark:bg-brand-900/50 dark:text-brand-300 mb-1">圖表一｜市場規模與成長率</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">全球核心 IDP 估值共識與 CAGR</h3>
             </div>
             <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
-              <button data-chart="spending" data-view="total" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">總支出</button>
-              <button data-chart="spending" data-view="breakdown" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">2027 結構</button>
-              <button data-chart="spending" data-view="agents" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Agents 支出</button>
+              <button data-chart="market" data-view="consensus" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">2025–2026 估值</button>
+              <button data-chart="market" data-view="cagr" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">細分 CAGR</button>
             </div>
           </div>
-          <div class="relative h-64 sm:h-72 w-full">
-            <canvas id="chart-spending"></canvas>
+          <div class="relative h-72 w-full">
+            <canvas id="chart-market"></canvas>
           </div>
-          <p id="caption-spending" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
-            Gartner 2026 年 11 月預測將 2027 全球 AI 支出由年初版（$3,337B）大幅上修至 $4,050B（年增 47.5%），單位：十億美元。
-          </p>
+          <p id="caption-market" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
         </div>
 
-        <!-- Chart Card 2: OECD Adoption & Size Gap -->
+        <!-- CHART 2: Trend 1 Governance & EBIT -->
         <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
-          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
             <div>
-              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 mb-1">歷史實績｜OECD 2026</span>
-              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">OECD 企業 AI 採用趨勢與規模落差</h3>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300 mb-1">圖表二｜趨勢一：治理與財務實證</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">量產成功 vs 失敗落差與 EBIT 分布</h3>
             </div>
             <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
-              <button data-chart="oecd" data-view="trend" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">2023–2025 趨勢</button>
-              <button data-chart="oecd" data-view="size" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">企業規模落差</button>
+              <button data-chart="governance" data-view="pilot" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">量產治理落差</button>
+              <button data-chart="governance" data-view="ebit" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">EBIT 影響分布</button>
             </div>
           </div>
-          <div class="relative h-64 sm:h-72 w-full">
-            <canvas id="chart-oecd"></canvas>
+          <div class="relative h-72 w-full">
+            <canvas id="chart-governance"></canvas>
           </div>
-          <p id="caption-oecd" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
-            OECD 企業 AI 使用率由 2023 年 8.7% 快速攀升至 2025 年 20.2%；切換「企業規模落差」可見大型企業（52.0%）大幅領先小型企業（17.4%）。
-          </p>
+          <p id="caption-governance" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
         </div>
 
-        <!-- Chart Card 3: Taiwan & Singapore APAC Adoption -->
+        <!-- CHART 3: Trend 2 Technical Benchmarks -->
         <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
-          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
             <div>
-              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300 mb-1">亞太與台灣｜經濟部 / IMDA</span>
-              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">台灣與新加坡產業 AI 採用深度剖析</h3>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300 mb-1">圖表三｜趨勢二：多模態與小模型基準</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">ParseBench / OmniDocBench / ViDoRe</h3>
             </div>
             <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
-              <button data-chart="apac" data-view="taiwan" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">台灣商業服務業</button>
-              <button data-chart="apac" data-view="singapore" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">新加坡五大產業</button>
-              <button data-chart="apac" data-view="tw-skills" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">台灣能力需求</button>
+              <button data-chart="bench" data-view="omni" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">OmniDocBench</button>
+              <button data-chart="bench" data-view="parse" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">ParseBench</button>
+              <button data-chart="bench" data-view="vidore" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">ViDoRe RAG</button>
             </div>
           </div>
-          <div class="relative h-64 sm:h-72 w-full">
-            <canvas id="chart-apac"></canvas>
+          <div class="relative h-72 w-full">
+            <canvas id="chart-bench"></canvas>
           </div>
-          <p id="caption-apac" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
-            經濟部商業署統計：台灣商業服務業 2025 年 31.9%、2026 年 35.8%（規模化 12.7%＋導入 23.1%）。2027 年 39.7% 為基準線性推估，非官方預測。
-          </p>
+          <p id="caption-bench" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
         </div>
 
-        <!-- Chart Card 4: D&A Market & Enterprise ROI Reality -->
+        <!-- CHART 4: Trend 3 Fraud Surge & RAG Hallucination -->
         <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
-          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
             <div>
-              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300 mb-1">軟體市場與 ROI｜IDC / McKinsey / MIT</span>
-              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">D&amp;A 市場規模 vs 企業 ROI 現實</h3>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-orange-100 text-orange-800 dark:bg-orange-900/50 dark:text-orange-300 mb-1">圖表四｜趨勢三：內外部風險實測</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">AI 詐欺暴增 vs 主流模型 RAG 幻覺率</h3>
             </div>
             <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
-              <button data-chart="roi" data-view="mckinsey" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">ROI 與洞察品質</button>
-              <button data-chart="roi" data-view="dna" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">D&amp;A / BI 市場</button>
+              <button data-chart="trust" data-view="fraud" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">AI 詐欺增幅</button>
+              <button data-chart="trust" data-view="hallucination" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">RAG 忠實度錯誤</button>
             </div>
           </div>
-          <div class="relative h-64 sm:h-72 w-full">
+          <div class="relative h-72 w-full">
+            <canvas id="chart-trust"></canvas>
+          </div>
+          <p id="caption-trust" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
+        </div>
+
+        <!-- CHART 5: Trend 4 AI Budget & 500x Cost Gap -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300 mb-1">圖表五｜趨勢四：AI FinOps 推論精算</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">企業 AI 預算結構與每千頁解析成本</h3>
+            </div>
+            <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
+              <button data-chart="finops" data-view="cost" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">每千頁成本 (500x)</button>
+              <button data-chart="finops" data-view="budget" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">AI 預算分布</button>
+            </div>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="chart-finops"></canvas>
+          </div>
+          <p id="caption-finops" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
+        </div>
+
+        <!-- CHART 6: Trend 5 Payback, ROI & Vertical Savings -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm flex flex-col">
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 mb-1">圖表六｜趨勢五：垂直變現與 ROI</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">職能回本速度與五大產業年省金額</h3>
+            </div>
+            <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
+              <button data-chart="roi" data-view="verticals" class="chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">五大產業年省</button>
+              <button data-chart="roi" data-view="functions" class="chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400">職能回本與 ROI</button>
+            </div>
+          </div>
+          <div class="relative h-72 w-full">
             <canvas id="chart-roi"></canvas>
           </div>
-          <p id="caption-roi" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
-            McKinsey 2026 與 MIT Tech Review Insights 2026：企業持續加碼投資（60%），但僅 37% 見到 EBIT 正面貢獻、僅 24% 能完整評估 Agent 洞察。
-          </p>
+          <p id="caption-roi" class="mt-4 text-xs text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3"></p>
         </div>
 
       </div>
     </section>
 
-    <!-- SECTION 3: Mermaid Architecture & Workflows -->
-    <section id="architecture" class="scroll-mt-24 space-y-8">
+    <!-- SECTION 3: Interactive AI FinOps Inference Tiering Calculator -->
+    <section id="finops-sim" class="scroll-mt-24">
+      <div class="bg-gradient-to-br from-slate-900 via-brand-950 to-slate-900 text-white rounded-3xl border border-brand-800/60 p-6 sm:p-8 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-5 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Interactive Simulator / AI FinOps</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold mt-1">分層推論路由（Inference Tiering）成本試算器</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">依據報告實測費率（高階代理 $15/千頁 vs 標準通道 $1.50/千頁 vs 自建 GPU $0.04/千頁），即時模擬分流節省效益。</p>
+          </div>
+          <div class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/15 text-xs font-mono text-cyan-200 shrink-0">
+            基準建議：80% 標準通道 + 20% 高階代理
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <!-- Sliders -->
+          <div class="lg:col-span-5 space-y-5">
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-semibold mb-2">
+                <label for="sim-pages" class="text-slate-200">每月商業文件處理量</label>
+                <span id="sim-pages-val" class="font-mono text-cyan-300">50 萬頁 / 月</span>
+              </div>
+              <input id="sim-pages" type="range" min="10" max="500" step="10" value="50" class="w-full accent-cyan-400 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>10 萬頁</span><span>250 萬頁</span><span>500 萬頁</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-semibold mb-2">
+                <label for="sim-complex" class="text-slate-200">高複雜度例外件比例（交由高階代理）</label>
+                <span id="sim-complex-val" class="font-mono text-amber-300">20%</span>
+              </div>
+              <input id="sim-complex" type="range" min="5" max="80" step="5" value="20" class="w-full accent-amber-400 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>5% (高度標準化)</span><span>20% (基準)</span><span>80% (高變異)</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs sm:text-sm font-semibold text-slate-200 mb-2">標準通道採用的解析引擎</label>
+              <div class="grid grid-cols-2 gap-2 text-xs">
+                <button type="button" data-tier-price="1.5" class="sim-tier-btn px-3 py-2.5 rounded-xl bg-cyan-500/25 border border-cyan-400 text-white font-bold text-left">
+                  <div>公有雲基礎 OCR</div>
+                  <div class="text-[11px] text-cyan-200 font-mono">$1.50 / 千頁</div>
+                </button>
+                <button type="button" data-tier-price="0.04" class="sim-tier-btn px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-slate-300 hover:bg-white/10 font-bold text-left">
+                  <div>自建 GPU 輕量模型</div>
+                  <div class="text-[11px] text-slate-400 font-mono">$0.04 / 千頁 (純算力)</div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Output Cards -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-5">
+              <div class="text-xs text-slate-400 mb-1">全數使用高階代理 ($15/千頁)</div>
+              <div id="sim-all-agent" class="text-2xl font-extrabold font-mono text-rose-300">$7,500</div>
+              <div class="text-[11px] text-slate-400 mt-1">每月推論支出預估</div>
+            </div>
+            <div class="rounded-2xl bg-white/10 border border-cyan-400/40 p-5">
+              <div class="text-xs text-cyan-200 mb-1">導入 FinOps 分層路由</div>
+              <div id="sim-tiered" class="text-2xl font-extrabold font-mono text-cyan-300">$2,100</div>
+              <div class="text-[11px] text-slate-300 mt-1">每月混合推論支出</div>
+            </div>
+            <div class="rounded-2xl bg-emerald-500/15 border border-emerald-400/40 p-5">
+              <div class="text-xs text-emerald-200 mb-1">預估年度可節省算力</div>
+              <div id="sim-annual-save" class="text-2xl font-extrabold font-mono text-emerald-300">$64,800</div>
+              <div id="sim-save-pct" class="text-[11px] text-emerald-200 mt-1 font-semibold">降本幅度：72.0%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Top 5 Trends Interactive Deep Dive -->
+    <section id="trends" class="scroll-mt-24 space-y-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">03 / System Architecture &amp; Mermaid Flows</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">Mermaid 系統架構、決策流程與治理藍圖</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">03 / Deep Dive Analysis</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">2027 智慧文件 AI 五大趨勢深度解析</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">點選任一趨勢卡片檢視完整實證、代表廠商、工程權衡與決策要點</p>
+      </div>
+
+      <!-- 5 Trend Tabs -->
+      <div id="trend-tabs" class="grid grid-cols-1 sm:grid-cols-5 gap-2.5">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Active Trend Detail Card -->
+      <div id="trend-detail" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- SECTION 5: Mermaid Architecture & Workflows -->
+    <section id="mermaid-section" class="scroll-mt-24 space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">04 / Mermaid Architecture &amp; Workflows</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">Mermaid 目標架構藍圖、防偽決策與落地流程</h2>
         </div>
         <div class="flex items-center gap-2">
           <button id="copy-mermaid-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-brand-50 dark:hover:bg-brand-900/40 hover:text-brand-700 dark:hover:text-brand-300 border border-slate-200 dark:border-slate-700 transition-colors">
             <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-            複製目前 Mermaid 語法
+            複製 Mermaid 語法
           </button>
           <button id="toggle-mermaid-code" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-colors">
             <i data-lucide="code-2" class="w-3.5 h-3.5"></i>
@@ -411,312 +501,86 @@
         </div>
       </div>
 
-      <!-- Mermaid Tabs -->
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
         <div class="flex overflow-x-auto no-scrollbar border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/70 p-2 gap-2">
-          <button data-mermaid="ecosystem" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white shadow-sm transition-all">
-            <i data-lucide="layers" class="w-4 h-4"></i>
-            十大趨勢系統依存架構
+          <button data-mermaid="blueprint" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white shadow-sm transition-all">
+            <i data-lucide="network" class="w-4 h-4"></i>
+            2027 混合參考架構藍圖
           </button>
-          <button data-mermaid="agentflow" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all">
-            <i data-lucide="git-branch" class="w-4 h-4"></i>
-            Agentic AI 選擇性自治與風控流程
+          <button data-mermaid="compliance" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            可驗證信任與多層防偽決策流
           </button>
-          <button data-mermaid="gantt" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all">
+          <button data-mermaid="roadmap" class="mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all">
             <i data-lucide="gantt-chart" class="w-4 h-4"></i>
-            2027–2028 18 個月實施甘特圖
+            2027 企業落地五步時程甘特圖
           </button>
         </div>
 
         <div class="p-5 sm:p-8">
-          <p id="mermaid-description" class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed"></p>
-
-          <!-- Rendered Mermaid Diagram -->
-          <div id="mermaid-stage" class="mermaid-container w-full overflow-x-auto rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-6 min-h-[300px] flex items-center justify-center">
+          <p id="mermaid-desc" class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed"></p>
+          <div id="mermaid-stage" class="mermaid-container w-full overflow-x-auto rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-6 min-h-[320px] flex items-center justify-center">
             <div class="text-sm text-slate-400 animate-pulse">正在渲染 Mermaid 圖表...</div>
           </div>
-
-          <!-- Optional Code Viewer -->
           <div id="mermaid-code-panel" class="hidden mt-4">
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1.5">Mermaid 原始語法（可直接貼入 Notion / GitHub / Mermaid Live）：</div>
-            <pre id="mermaid-code-content" class="p-4 rounded-xl bg-slate-900 text-emerald-300 text-xs font-mono overflow-x-auto leading-relaxed"></pre>
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1.5">Mermaid 原始語法：</div>
+            <pre id="mermaid-code-content" class="p-4 rounded-xl bg-slate-900 text-cyan-300 text-xs font-mono overflow-x-auto leading-relaxed"></pre>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: Top 10 Trends Interactive Explorer -->
-    <section id="top-trends" class="scroll-mt-24 space-y-8">
+    <!-- SECTION 6: Interactive Decision Matrices (Vendors, Regulations, Anti-Fraud) -->
+    <section id="matrices" class="scroll-mt-24 space-y-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">04 / Deep Dive Analysis</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">2027 十大趨勢深度解析</h2>
-        </div>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">點選任一趨勢卡片展開完整數據、全球與台灣指標案例及可執行建議</p>
-      </div>
-
-      <!-- Trend Selector Pills -->
-      <div id="trend-selector-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-        <!-- Populated by JS -->
-      </div>
-
-      <!-- Active Trend Detail Card -->
-      <div id="trend-detail-panel" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden transition-all">
-        <!-- Populated by JS -->
-      </div>
-    </section>
-
-    <!-- SECTION 5: Interactive Comparison Matrix -->
-    <section id="comparison-matrix" class="scroll-mt-24 space-y-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">05 / Comparison Matrix</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">十大趨勢互動式比較矩陣</h2>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <div class="relative">
-            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
-            <input id="matrix-search" type="text" placeholder="搜尋關鍵字（如 Gartner、中信、成本）..." class="pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500 w-64" />
-          </div>
-          <select id="matrix-maturity-filter" class="px-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-500">
-            <option value="all">全部成熟度</option>
-            <option value="成熟／重構期">成熟／重構期</option>
-            <option value="快速制度化">快速制度化</option>
-            <option value="加速成長">加速成長</option>
-            <option value="成長期">成長期</option>
-            <option value="成長早期">成長早期</option>
-          </select>
-          <button id="open-compare-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition-colors">
-            <i data-lucide="columns-2" class="w-4 h-4"></i>
-            並排比較 (<span id="compare-count">0</span>/3)
-          </button>
-        </div>
-      </div>
-
-      <p class="text-xs text-slate-500 dark:text-slate-400">
-        提示：勾選表格左側核取方塊（最多 3 項），再點擊「並排比較」即可開啟跨趨勢對照視窗。
-      </p>
-
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse min-w-[960px]">
-            <thead>
-              <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 uppercase tracking-wider">
-                <th class="p-3.5 w-10 text-center">比較</th>
-                <th class="p-3.5 w-44">趨勢名稱</th>
-                <th class="p-3.5 w-28">成熟度</th>
-                <th class="p-3.5">量化指標</th>
-                <th class="p-3.5">台灣／亞太案例</th>
-                <th class="p-3.5">2027 展望</th>
-                <th class="p-3.5">可執行建議</th>
-              </tr>
-            </thead>
-            <tbody id="matrix-tbody" class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
-              <!-- Populated by JS -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 6: 18-Month Roadmap Table & Evaluation Milestones -->
-    <section id="roadmap" class="scroll-mt-24 space-y-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">06 / Implementation Roadmap</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">18 個月三階段企業實施路線圖</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">05 / Strategic Matrices</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">供應商選型、法規時程與防偽實戰矩陣</h2>
         </div>
         <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
-          <button data-phase="all" class="phase-filter-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">全部階段 (10)</button>
-          <button data-phase="基礎與治理" class="phase-filter-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400">基礎與治理</button>
-          <button data-phase="Production" class="phase-filter-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400">Production</button>
-          <button data-phase="Scale" class="phase-filter-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400">Scale</button>
+          <button data-matrix="vendors" class="matrix-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm">五大供應商路線</button>
+          <button data-matrix="regulations" class="matrix-tab-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400">法規與合規里程碑</button>
+          <button data-matrix="fraud" class="matrix-tab-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400">防偽技術實戰盲區</button>
         </div>
       </div>
 
-      <!-- Phase Summary Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm border-t-4 border-t-brand-500">
-          <div class="text-xs font-bold text-brand-600 dark:text-brand-400 mb-1">第 1–6 個月｜Phase 1</div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">基礎與治理</h3>
-          <p class="mt-2 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            盤點高價值流程、建立 AI inventory 與風險分級、建置企業 Semantic Layer 與資料品質、確立 FinOps 與 Evaluation 基線。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm border-t-4 border-t-emerald-500">
-          <div class="text-xs font-bold text-emerald-600 dark:text-emerald-400 mb-1">第 7–12 個月｜Phase 2</div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">Production 正式上線</h3>
-          <p class="mt-2 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            選定 3–5 個高價值流程上線：受控對話式 BI 與 RAG、低風險 Agent 工作流、多模態非結構化資料分析，導入 Human Override 與商業 KPI。
-          </p>
-        </div>
-        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm border-t-4 border-t-indigo-500">
-          <div class="text-xs font-bold text-indigo-600 dark:text-indigo-400 mb-1">第 13–18 個月｜Phase 3</div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">Scale 規模化與自治</h3>
-          <p class="mt-2 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            擴大至 Multi-Agent 跨系統協作、導入即時 Decision Intelligence，並持續執行企業級 Runtime 治理與模型成本最佳化。
-          </p>
-        </div>
-      </div>
-
-      <!-- Roadmap Interactive Table -->
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 uppercase">
-                <th class="p-4">階段</th>
-                <th class="p-4">核心任務</th>
-                <th class="p-4">啟動月份</th>
-                <th class="p-4">執行期間</th>
-                <th class="p-4">時程視覺條（2027-01 ～ 2028-03）</th>
-              </tr>
-            </thead>
-            <tbody id="roadmap-tbody" class="divide-y divide-slate-100 dark:divide-slate-800 text-sm">
-              <!-- Populated by JS -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- First Milestone Callout -->
-      <div class="rounded-2xl bg-gradient-to-r from-brand-50 to-emerald-50 dark:from-brand-950/50 dark:to-emerald-950/40 border border-brand-200/70 dark:border-brand-800/60 p-5 sm:p-6 flex flex-col sm:flex-row items-start gap-4">
-        <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0">
-          <i data-lucide="target" class="w-5 h-5"></i>
-        </div>
-        <div class="space-y-1.5">
-          <h4 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">第一個里程碑應是「能否量測」，而非「是否已買 AI」</h4>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            所有 Pilot 擴大前皆應具備 Baseline、Business Owner、目標值、成本上限與停止條件。MIT Technology Review Insights 指出<strong>僅 24% 受訪企業能評估所有 Agent 產生的洞察</strong>，意味 Evaluation 能力本身將成為 2027 年企業 AI 的核心護城河。
-          </p>
-        </div>
+      <div id="matrix-container" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+        <!-- Populated by JS -->
       </div>
     </section>
 
-    <!-- SECTION 7: Five Major Risks & Governance -->
-    <section id="risks" class="scroll-mt-24 space-y-8">
+    <!-- SECTION 7: 5-Step Enterprise Action Playbook (Interactive Checklist) -->
+    <section id="playbook" class="scroll-mt-24 space-y-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">07 / Risks &amp; Governance</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">五大核心風險、法規時程與管理含意</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">06 / 2027 Execution Playbook</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">2027 企業落地執行五步行動清單</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">企業準備度檢核：</span>
+          <span id="playbook-progress-badge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300">0 / 5 完成</span>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <!-- Risk 1 -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3 hover:border-rose-300 dark:hover:border-rose-800 transition-colors">
-          <div class="flex items-center justify-between">
-            <span class="w-9 h-9 rounded-xl bg-rose-100 dark:bg-rose-900/40 text-rose-600 dark:text-rose-400 flex items-center justify-center">
-              <i data-lucide="key-round" class="w-5 h-5"></i>
-            </span>
-            <span class="text-xs font-mono font-bold text-rose-600 dark:text-rose-400">RISK 01</span>
-          </div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">錯誤資料與過度權限（Agent Identity）</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            最大技術風險不是模型不夠聰明，而是取得錯誤語意或過度權限後「以更快速度做錯事」。IAM 必須延伸至 Agent Identity：獨立服務身分、最小權限、憑證期限與 Kill Switch。
-          </p>
-        </div>
-
-        <!-- Risk 2 -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3 hover:border-amber-300 dark:hover:border-amber-800 transition-colors">
-          <div class="flex items-center justify-between">
-            <span class="w-9 h-9 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-400 flex items-center justify-center">
-              <i data-lucide="database-zap" class="w-5 h-5"></i>
-            </span>
-            <span class="text-xs font-mono font-bold text-amber-600 dark:text-amber-400">RISK 02</span>
-          </div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">資料與語意債務放大</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            當跨部門對營收、毛利、活躍客戶定義不一，AI 會把潛藏在報表中的矛盾迅速放大。Gartner 直指缺乏 Semantics 將直接導致幻覺、偏誤、法律風險與預算浪費。
-          </p>
-        </div>
-
-        <!-- Risk 3 -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3 hover:border-orange-300 dark:hover:border-orange-800 transition-colors">
-          <div class="flex items-center justify-between">
-            <span class="w-9 h-9 rounded-xl bg-orange-100 dark:bg-orange-900/40 text-orange-600 dark:text-orange-400 flex items-center justify-center">
-              <i data-lucide="coins" class="w-5 h-5"></i>
-            </span>
-            <span class="text-xs font-mono font-bold text-orange-600 dark:text-orange-400">RISK 03</span>
-          </div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">ROI Illusion（投資報酬幻覺）</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            節省幾分鐘或大量產出內容不等於 EBIT 改善。僅 37% 企業見到 EBIT 正向貢獻，20% 已受成本限制。CFO、CIO、CDAO 需共同建立從 Token/GPU 到毛利的完整價值鏈。
-          </p>
-        </div>
-
-        <!-- Risk 4 -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3 hover:border-indigo-300 dark:hover:border-indigo-800 transition-colors">
-          <div class="flex items-center justify-between">
-            <span class="w-9 h-9 rounded-xl bg-indigo-100 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-              <i data-lucide="scale" class="w-5 h-5"></i>
-            </span>
-            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">RISK 04</span>
-          </div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">法遵與跨境資料（Jurisdiction-Aware）</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            台灣《人工智慧基本法》已於 2026/01/14 施行；歐盟 AI Act 要求 2027/08/02 前設置監管沙盒，Annex III 高風險規則預計 2027/12/02 適用。部署管線需內建機器可驗證的合規閘門。
-          </p>
-        </div>
-
-        <!-- Risk 5 -->
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-3 hover:border-teal-300 dark:hover:border-teal-800 transition-colors">
-          <div class="flex items-center justify-between">
-            <span class="w-9 h-9 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center">
-              <i data-lucide="users" class="w-5 h-5"></i>
-            </span>
-            <span class="text-xs font-mono font-bold text-teal-600 dark:text-teal-400">RISK 05</span>
-          </div>
-          <h3 class="text-base font-bold text-slate-900 dark:text-white">人才與組織能力兩極化</h3>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            大型與小型企業採用落差逾 34 個百分點，台灣 47% 企業尚未規劃 AI 人才策略。缺乏 AI Literacy 的員工不是「不用 AI」，而是無法驗證與管理 AI，需將能力納入職務標準與績效。
-          </p>
-        </div>
-
-        <!-- Compliance Timeline Card -->
-        <div class="bg-gradient-to-br from-slate-900 to-brand-950 text-white rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
-          <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-cyan-300 mb-2">關鍵法規與治理時間軸</div>
-            <ul class="space-y-3 text-xs">
-              <li class="flex gap-3">
-                <span class="font-mono text-emerald-300 shrink-0">2026/01</span>
-                <span class="text-slate-200">台灣《人工智慧基本法》（20 條）公布施行，行政院成立國家 AI 戰略特別委員會。</span>
-              </li>
-              <li class="flex gap-3">
-                <span class="font-mono text-cyan-300 shrink-0">2026/08</span>
-                <span class="text-slate-200">歐盟 AI Act 一般主要規則開始適用。</span>
-              </li>
-              <li class="flex gap-3">
-                <span class="font-mono text-amber-300 shrink-0">2027/08</span>
-                <span class="text-slate-200">歐盟成員國須於 2027/08/02 前至少設置一個 Regulatory Sandbox。</span>
-              </li>
-              <li class="flex gap-3">
-                <span class="font-mono text-rose-300 shrink-0">2027/12</span>
-                <span class="text-slate-200">歐盟 AI Act Annex III 高風險 AI 規則預計自 2027/12/02 正式適用。</span>
-              </li>
-            </ul>
-          </div>
-          <div class="pt-3 border-t border-white/10 text-[11px] text-slate-400">
-            高風險流程必答五問：誰授權？用何資料？做何動作？誰可停止？出錯如何回復？
-          </div>
-        </div>
+      <div id="playbook-list" class="space-y-4">
+        <!-- Populated by JS -->
       </div>
     </section>
 
-    <!-- SECTION 8: References / Appendix B -->
+    <!-- SECTION 8: References Accordion -->
     <section id="references" class="scroll-mt-24">
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
         <button id="toggle-refs-btn" type="button" class="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Appendix B</span>
-            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">原研究引文索引（共 32 筆權威來源與個案）</h3>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">References</span>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">主要引用機構、基準評測與法規來源索引</h3>
           </div>
           <i id="refs-chevron" data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform"></i>
         </button>
         <div id="refs-list" class="hidden px-6 pb-6 border-t border-slate-100 dark:border-slate-800">
-          <ol id="refs-ol" class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs text-slate-600 dark:text-slate-400 list-decimal list-inside">
+          <ul id="refs-ul" class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs text-slate-600 dark:text-slate-400">
             <!-- Populated by JS -->
-          </ol>
+          </ul>
         </div>
       </div>
     </section>
@@ -727,647 +591,734 @@
   <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-10 mt-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
       <div>
-        <strong class="text-slate-800 dark:text-slate-200">2027 商業智慧（BI）與商業 AI 應用十大趨勢研究報告</strong>｜互動式網頁版
+        <strong class="text-slate-800 dark:text-slate-200">2027 商業智慧文件 AI 應用五大趨勢深度報告</strong>｜互動式決策儀表板
       </div>
       <div>
-        研究基準日：2026 年 12 月 8 日｜依原研究文字與數據忠實呈現，不補造缺失數據
+        資料截至 2026 年 Q4 公開資訊｜已明確標示機構口徑差異與供應商自評偏誤風險
       </div>
     </div>
   </footer>
 
-  <!-- Side-by-Side Comparison Modal -->
-  <div id="compare-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
-    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-2xl max-w-5xl w-full max-h-[85vh] flex flex-col overflow-hidden">
-      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-        <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-          <i data-lucide="columns-2" class="w-5 h-5 text-brand-600 dark:text-brand-400"></i>
-          跨趨勢並排比較
-        </h3>
-        <button id="close-compare-modal" type="button" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-      <div id="compare-modal-body" class="p-6 overflow-y-auto">
-        <!-- Populated by JS -->
-      </div>
-    </div>
-  </div>
-
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2">
     <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i>
-    <span id="toast-msg">已複製到剪貼簿</span>
+    <span id="toast-msg">已完成操作</span>
   </div>
 
   <!-- Application Script -->
   <script>
     // =========================================================================
-    // 1. COMPLETE STRUCTURED REPORT DATA (100% Faithful to Source Document)
+    // 1. STRUCTURED REPORT DATA (100% Faithful to 2027智慧文件AI五大趨勢.docx)
     // =========================================================================
     const TRENDS_DATA = [
       {
         id: 1,
-        shortTitle: 'Agentic AI 與多代理',
-        title: '趨勢一：Agentic AI 與多代理商業流程',
-        maturity: '成長期',
-        definition: '能在設定目標後自行規劃步驟、取得資料、呼叫工具並執行任務的 AI 系統，區別於傳統僅回答問題的 Copilot。',
-        drivers: '基礎模型工具使用能力提升、企業 SaaS 將 Agents 內嵌於 CRM/ERP/BI、管理階層追求端到端流程自動化。',
-        metrics: 'Agents/Assistants 2027 約 US$67B（2026 約 US$30B）；2026 年底最高 40% 企業應用含任務 Agent；2027 約 1/3 採多代理協作；但逾 40% 專案 2027 底前可能取消。',
-        twCase: '中國信託銀行（2026）：將大型主機 COBOL 逆向工程改造成由 Supervisor 協調七個專責 Agent 的 multi-agent pipeline，並加入 quality gate 與 audit trail。',
-        globalCase: 'Salesforce「Customer Zero」：一年內服務 Agent 處理逾 150 萬件支援請求；SDR Agent 處理逾 4.3 萬筆 leads 並從沉睡名單產生約 170 萬美元 pipeline；Slack Agent 宣稱釋放約 50 萬工作小時。',
-        outlook: '高成長但淘汰率高；2027 年應採「選擇性自治」而非追求全面自治。',
-        action: '依風險分為低風險查詢、可逆操作、高風險不可逆決策三級；KPI 應計算「成功完成任務率、人工介入率、每成功任務成本、錯誤回復成本與週期時間」。'
+        short: '代理式工作流與治理回撤',
+        title: '趨勢一：從單點擷取邁向代理式文件工作流，2027 迎來治理與回撤分水嶺',
+        tag: 'Agentic Workflows',
+        color: 'brand',
+        summary: '文件處理不再止於擷取欄位與匯出 JSON，而是以「規劃器—執行器（Planner-Executor）」架構自主拆解多文件封包、執行跨檔核對與系統過帳。然 2027 年將因算力超支與脈絡斷層迎來理性修正。',
+        metrics: [
+          'Gartner 預警：逾 40% 代理式 AI 專案恐於 2027 年底前取消；40% 企業因治理事故降級或下線代理。',
+          'Forrester 預測：20% 代理式工作流將回撤至確定性自動化以遏止 Token 超支；僅 25% 上下文層足以支撐量產。',
+          'CodeNinety 2026：量產專案在高階贊助（84.8% vs 31.1%）與量化指標（78.8% vs 18.2%）大幅領先；62.4% 停滯源於資料品質缺陷。',
+          '台灣實況：資策會 MIC 指出八成台灣製造業 AI 實踐面臨數據品質挑戰；74% AI 財務回報集中於前 20% 成熟企業。'
+        ],
+        cases: 'UiPath IXP + Maestro、Hyperscience 2026 春季版（智慧推論）、Tungsten TotalAgility 2026.1、DocuSign IAM AI Agents、Box AI Studio；台灣思邁智能 MaiAgent 結合 Agentic RAG 與 UOFX BPM。',
+        strategy: '導入「企業上下文平台（AI Context Platforms）」（Gartner 預估 2027 準確率 +80%、算力 -60%），並回歸「確定性流程＋代理式推理」混合編排與 AI 代理複合身分零信任管理（防範 2028 年占資安事件 25% 的權限濫用）。'
       },
       {
         id: 2,
-        shortTitle: '生成式／對話式 BI',
-        title: '趨勢二：生成式／對話式 BI 成為主要分析入口',
-        maturity: '成長期',
-        definition: '透過自然語言直接提出「為何本季毛利下降」「哪些客群最可能流失」等問題，系統自動完成查詢、分析、解釋甚至提出行動。',
-        drivers: 'GenAI UX 成熟、低門檻自助分析需求、雲端分析平台與 Chatbot 介面普及。',
-        metrics: 'Gartner 估計全球 Analytic Platforms 2025 年約 US$48.6B（2023–2028 CAGR 15.5%，研究算術延伸 2027 約 US$64.8B）。MIT 調查：48% 洞察促成改善行動（高於去年 37%）；描述性洞察 83% 優良，處方型僅 45%。',
-        twCase: '中信銀行市場研究團隊：導入 Researcher Agent 後，過往需 20 天的新興議題情境報告，在相同時間內可一次生成涵蓋逾 70% 內容的多版本報告，人員轉向假設驗證與風險判斷。',
-        globalCase: 'MIT Technology Review Insights（400 名大型企業主管）：AI analytics agents 產出洞察促成實際業務改善的比例一年內提升 11 個百分點。',
-        outlook: 'BI 介面由「Dashboard-first」全面走向「Conversation + Dashboard + Action」。',
-        action: '切忌讓 LLM 直接對資料庫自由產 SQL，應透過核准指標、語意層、權限與查詢防護建立「受控自然語言分析」，並完整記錄查詢以供稽核。'
+        short: '視覺原生 RAG 與輕量 VLM',
+        title: '趨勢二：視覺原生多模態檢索（Vision-Native RAG）與輕量專用模型顛覆傳統 OCR',
+        tag: 'Vision-Native RAG',
+        color: 'cyan',
+        summary: '純淨印刷英文 OCR 已成無差異化商品（現代引擎均達 97%–99%），2027 決勝焦點轉向跨頁財務表格、圖表還原、刪除線與退化掃描件。10 億參數以下專用視覺模型已全面超越數百億參數通用大模型。',
+        metrics: [
+          'OmniDocBench v1.6：PaddleOCR-VL-1.6（0.9B, 96.34%）、MinerU2.5-Pro（1.2B, 95.75%）完勝 Qwen3-VL-235B（89.78%），參數量僅 1/261。',
+          'ParseBench 圖表與格式符號：OCRia-1 圖表 85.1 分（傳統 OCR 僅 0.1–1.2 分）、刪除線/核取方塊 83.4 分（AWS Textract 4.65 分）。',
+          'ViDoRe 視覺檢索：ColQwen2.5-7B 在綜合視覺文件領先純文字 RAG 37 個百分點（83% vs 46%），高密度財務 PDF 領先 22 個百分點（84% vs 62%）。',
+          '速度與成本：地端 PaddleOCR 0.4 秒/頁（雲端 API 1.1–1.4 秒）；B200 GPU 自建 ColQwen2.5 索引純算力僅 $0.04/千頁。'
+        ],
+        cases: 'PaddleOCR-VL-1.6（Apache 2.0、109 語言）、LightOnOCR-3 4B、Chandra OCR 2、LlamaParse (OCRia-1)、ColQwen2.5、騰訊 EVIE-8B 與檔案系統推理架構 DocFS（快 10.3 倍、減 10.1 倍 Token）。',
+        strategy: '採「分流共存」原則：純文字維持 Text-RAG，財報/圖表/掃描庫導入視覺原生檢索（須以 PQ/OPQ 壓縮解決多向量 120 倍儲存占用）；台灣企業務必以繁體中文手寫、印章與 Real5 物理退化單據實測驗收。'
       },
       {
         id: 3,
-        shortTitle: '企業語意層與 Context',
-        title: '趨勢三：企業語意層、Knowledge Graph 與 Context Engineering',
-        maturity: '加速成長',
-        definition: '將資料欄位轉化為一致的企業業務概念、關係、規則與指標；GraphRAG 則以知識圖譜強化複雜關係檢索與推理。',
-        drivers: '解決 Agent 幻覺與商業脈絡缺失（55% 主管列為洞察品質不佳首因）、提升準確率與降低推論成本。',
-        metrics: 'Gartner 2026：優先投資 AI-ready semantics，至 2027 年可提高 Agentic AI 準確率最多 80%、降低成本最多 60%；至 2029 年約 40% 企業使用 GraphRAG。',
-        twCase: '台灣公開個案對「企業語意層 ROI」的量化資訊仍屬「未明確資料」，反映本地市場尚處架構建設早期。',
-        globalCase: 'Databricks Genie Agents（2026）：將 tables、documents、business definitions、metrics、permissions 與 tools 納入同一企業 context layer，並以 benchmark 單元測試監控退化。',
-        outlook: 'Semantic Layer 將成為與 IAM、Data Catalog、API Management 同等級的 AI 核心基礎設施。',
-        action: '優先於財務、銷售、供應鏈三個最常發生定義衝突的領域建立「唯一指標定義」，讓 BI 與 Agents 共用同一語意層。'
+        short: '可驗證信任與合規大限',
+        title: '趨勢三：法規強制力與 AI 詐欺激增，推動「可驗證信任架構」成為採購底線',
+        tag: 'Verifiable Trust',
+        color: 'rose',
+        summary: '歐盟 AI 法案 Annex III 高風險系統合規大限確立於 2027 年 12 月 2 日，加上生成式 AI 偽造工業化與 RAG 幻覺尚未歸零，採購分水嶺由「擷取準確率」轉向「稽核防禦力」。',
+        metrics: [
+          '外部詐欺暴增：生物辨識注入攻擊 +741%（iProov）、數位文件偽造 +244%（Entrust）、複雜多步驟詐欺 +180%（Sumsub）；人類辨識高擬真深偽僅約 25%。',
+          '亞太與經濟損失：亞太詐欺率逆勢升 16.4%（國民身分證占 60%）；IBM 2026 單次外洩平均成本 $499 萬美元；美國生成式 AI 詐欺損失 2027 估達 $400 億美元。',
+          '內部 RAG 幻覺：2026 前沿模型單純摘要幻覺降至 1.2%–1.6%，但真實 RAG 忠實度錯誤率仍達 4.2%–9.1%（長尾事實可達 15%–40%）。',
+          '強制引用緩解：像素級座標框溯源＋強制拒答（Abstention）可減少 30%–60% 無根據陳述。'
+        ],
+        cases: '歐盟 Digital Omnibus（Regulation (EU) 2026/1744）、台灣金管會《金融業運用 AI 指引》與 AI 攻擊防禦策略；Reducto、Extend、Hyperscience、ABBYY 內建座標框溯源與 HITL。',
+        strategy: '破除單靠 C2PA 與浮水印迷思（截圖或列印翻拍即失效），建立「PDF 產製器檢查＋ELA 像素鑑識＋邏輯稽核」多層防偽；導入「召回率優先」PII 自動遮蔽與 VPC/氣隙零外流架構。'
       },
       {
         id: 4,
-        shortTitle: '即時串流與決策智慧',
-        title: '趨勢四：即時資料串流與 Decision Intelligence',
-        maturity: '成長期',
-        definition: '透過 Event Streaming 與即時資料驅動受治理、可建模的商業決策，避免 Agent 依據過期庫存或延遲交易做錯決策。',
-        drivers: 'Agentic AI 營運自動化、IoT 感測與即時客戶互動需求。',
-        metrics: 'Gartner：用於 Agentic AI 的 data streaming 採用率將由 2025 年 <15% 升至 2028 年 >60%；明確建模的決策至 2029 年可信度高 5 倍、速度快 80%。台灣即時分析採用率為「未明確資料」。',
-        twCase: 'momo 新一代生成式 AI 客服整合 Azure OpenAI 與 RAG，回覆正確率逾 90%（2024 原客服服務約 330 萬人次），升級後自助服務意願增加 5%。',
-        globalCase: 'Gartner Decision Intelligence 平台框架與高頻即時營運場景普及。',
-        outlook: '2027 年高速擴散，即時資料、知識檢索與營運動作深度融合。',
-        action: '依「決策所需資料新鮮度」分級投資：詐欺、動態定價、庫存、客服與設備異常採秒～分鐘級；財務結帳與策略規劃無須盲目即時化。'
+        short: '成果定價與 AI FinOps',
+        title: '趨勢四：按席次計費加速瓦解，邁向成果導向定價與 AI FinOps 推論精算',
+        tag: 'AI FinOps & Pricing',
+        color: 'amber',
+        summary: '傳統 BPO 合約值下滑 14% 創 2020 來新低，Per-Seat SaaS 邏輯斷裂；但進階推理模型 Token 消耗暴增 5–30 倍，使推論成本躍居企業 AI 預算頭號支出。',
+        metrics: [
+          '推論成本通膨：推論與 API 消耗占企業 AI 預算 34.2% 居冠（企業平均投入 7.2% IT 預算於 AI）；至 2028 年單條代理工作流推論成本估增逾 5 倍。',
+          '商業模式轉向：買家偏好成果計費一年內由 11% 倍增至 23%；Gartner 預估 2030 年逾 40% 企業 SaaS 支出轉向用量／代理／成果制。',
+          '500 倍單價落差：自建 GPU 視覺索引 $0.04/千頁、公有雲純文字 OCR $1.50、版面解析 $10.00、高階代理抽取上看 $15.00–$20.00。',
+          '純成果制陣痛：軟體商毛利率恐壓縮 100–900 bps；HubSpot 試行期間淨新增客戶一度腰斬 50%，且須面對 ASC 606 舉證挑戰。'
+        ],
+        cases: 'UiPath 2026/08 推出跨 Automation Cloud 與 Test Cloud 共享單一 AI/Agentic 用量池；Medallia 2026 遭債權人接管成為舊定價模式警示。',
+        strategy: '採「三明治混合定價（平台治理底費＋共享點數池＋成果成功費）」；工程端落實 AI FinOps 分層路由，80% 標準件走低價通道、僅 20% 複雜例外件呼叫高階代理並設月度預算上限。'
       },
       {
         id: 5,
-        shortTitle: '多模態與非結構化分析',
-        title: '趨勢五：多模態與非結構化資料進入 BI 主流程',
-        maturity: '成長早期',
-        definition: 'BI 由傳統僅分析結構化表格，擴展為同時理解 PDF、合約、Email、錄音、客服通話、影像與簡報等非結構化資料。',
-        drivers: 'Enterprise RAG 成熟、多模態基礎模型能力躍升、企業大量高價值資訊存在於非結構化文件。',
-        metrics: 'Gartner 指出 2027 模型需求由 Agentic AI、multimodal 與行業專屬智慧共同驅動；目前無權威單獨公布多模態 BI 採用率（「未明確資料」）。',
-        twCase: '遠東商銀：利用 Google Cloud 多模態 AI 建置輿情分析，將線上媒體、社群與論壇資訊納入零售銀行分析，並透過台灣資料中心滿足金融合規。',
-        globalCase: '全球平台端（如 Databricks）已支援在同一 Agent 中跨 PDF、簡報、圖片與表格查詢，並回傳頁面級 Citation。',
-        outlook: '非結構化資料正式納入企業 BI 決策主流程。',
-        action: '從「非結構化資料量大且人工閱讀成本高」流程切入（合約審閱、客服品檢、採購、法遵、維修紀錄），以處理時間、抽查正確率與證據可追溯率衡量成效。'
-      },
-      {
-        id: 6,
-        shortTitle: '領域專用與主權 AI',
-        title: '趨勢六：領域專用模型、輕量模型與主權 AI',
-        maturity: '成長期',
-        definition: '依任務領域、成本、延遲與資料主權需求，以多模型架構與模型路由（Model Routing）取代「一律使用最大通用模型」。',
-        drivers: '推論成本壓力、低延遲要求、行業專業準確率、資料落地與國家主權合規。',
-        metrics: 'Gartner：專用模型終端支出 2026 年成長 210%、2027 年續增約 99%；但 Foundation Models 仍占 2027 GenAI 模型支出（約 US$51B）的 81%。',
-        twCase: '台灣推動可信任生成式 AI 模型 TAIDE，並核定四年逾新台幣 1,300 億元「AI 新十大建設」，涵蓋算力、主權 AI、智慧應用與人才。',
-        globalCase: '全球多模型路由架構與 DSLM（Domain-Specific Language Models）市場快速成形。',
-        outlook: '多模型 Routing 普及，大模型居底層核心、輕量與專用模型分擔高頻領域任務。',
-        action: '建立 Model Routing 與可替代性策略：敏感或固定領域任務採私有／小型模型，複雜推理再切換大型模型；採購應同時評估 accuracy、latency、cost per task 與資料落地。'
-      },
-      {
-        id: 7,
-        shortTitle: 'AI 治理與執行期控制',
-        title: '趨勢七：AI Governance 從政策文件變成 Runtime Control',
-        maturity: '快速制度化',
-        definition: '治理不再只是紙本政策，而是模型、Agent、資料與決策在執行期間必須接受機器可驗證的即時控制與稽核。',
-        drivers: '歐盟 AI Act 進入適用期、台灣 AI 基本法施行、Agent 自治權限擴大帶來的營運風險。',
-        metrics: '歐盟 AI Act 主要規則 2026/08 適用；2027/08/02 前須設監管沙盒；Annex III 高風險規則預計 2027/12/02 適用。台灣 AI 基本法全法 20 條於 2026/01/14 施行。',
-        twCase: '台灣《人工智慧基本法》三讀通過並施行，行政院成立國家人工智慧戰略特別委員會，治理正式進入制度化環境。',
-        globalCase: '歐盟 AI Act、NIST AI RMF 與 GenAI Profile 提供跨產業風險管理架構。',
-        outlook: '由政策文件治理全面轉向 Runtime Enforcement（執行期強制控制）。',
-        action: '建立 AI Inventory、Owner、風險分級、資料血緣、Human Override、決策日誌與 Red-team 評估；高風險流程若無法回答授權與停止機制，不應放寬自治。'
-      },
-      {
-        id: 8,
-        shortTitle: '融合式資料平台',
-        title: '趨勢八：Lakehouse、Data Fabric 與融合式資料平台',
-        maturity: '成熟／重構期',
-        definition: '將傳統孤立的 Data Warehouse、Data Lake、ML Platform 與 BI 整合為單一融合式資料基礎，消除重複副本與治理落差。',
-        drivers: '避免 BI/ML/Agent 各自複製資料造成的成本膨脹、延遲與權限定義不一致。',
-        metrics: 'IDC：2026 核心 D&A 軟體支出約 US$167.8B（Data Warehouse/Lakehouse 占 US$54.2B 為最大宗、BI 占 US$27.4B）；廣義 D&A 2027 近 US$340B。',
-        twCase: '台灣數位產業署：2026 Q3 電腦及資訊服務業營業額達 NT$1,960.8 億（年增 19.82%），前三季累計 NT$5,407.3 億（年增 15.32%），AI 上線帶動運算與資料平台需求。',
-        globalCase: 'Gartner 將「D&A Platform Convergence」列為核心趨勢，與 IDC 融合預測高度一致。',
-        outlook: 'AI-ready Data Foundation 成為企業導入 Agent 與 BI 的標準配備。',
-        action: '遵循「資料少搬移、權限一致、Catalog 共用、Open Formats 可替換」四原則；切勿為每個新 Agent 重建 ETL，應統一由受治理資料產品存取。'
-      },
-      {
-        id: 9,
-        shortTitle: 'AI FinOps 與 ROI 管理',
-        title: '趨勢九：AI FinOps、模型經濟學與 ROI 管理',
-        maturity: '成長期',
-        definition: '將 AI 變動成本（Token、GPU、API、Vector Search、Evaluation、Agent Runtime）納入精細財務治理，對齊真實商業產出。',
-        drivers: '營運成本上升壓力、CFO 投資報酬審查趨嚴、投入成長快於 EBIT 實現的落差。',
-        metrics: 'McKinsey 2026：20% 企業因成本限制 AI 使用；28% AI 預算超 ICT 10%；60% 明年續增投資；僅 37% 回報 EBIT 正面影響。',
-        twCase: 'BigGo（AWS 個案）：開發時間 -50%、開發成本 -50%、商品描述生成時間 -80%。1111 人力銀行：職缺描述撰寫時間 -67%、履歷投遞率 +12%。（屬供應商個案，非產業平均）',
-        globalCase: 'McKinsey 企業 ROI 調查與 Gartner 預警低價值 Agent 專案加速淘汰。',
-        outlook: '2027 年無法在 6–12 個月證明 KPI 與單位經濟效益的專案將被大幅縮編或取消。',
-        action: '建立 AI Unit Economics（每成功案件／研究報告／任務成本與毛利貢獻），動態依任務難度選模型，避免一律使用最高價模型。'
-      },
-      {
-        id: 10,
-        shortTitle: '人機協作與 AI 技能',
-        title: '趨勢十：人機協作、AI Literacy 與「Agent Manager」制度化',
-        maturity: '成長期',
-        definition: '從單純工具培訓轉向組織設計、角色重塑與人機混合團隊管理，將 AI 能力納入招募、職務標準與績效制度。',
-        drivers: 'AI 瓶頸由模型技術轉移至組織與技能缺口、流程重設需求。',
-        metrics: 'Gartner：2027 年 75% 招募流程納入 AI 能力認證或測試。Microsoft 2025（31 國 3.1 萬人）：81% 領導者預期 Agents 融入策略，28% 擬招募 AI Workforce Managers、32% 擬招募 Agent Specialists。',
-        twCase: '立法院引述 2025 調查：台灣 47% 企業尚未規劃 AI 人才策略；最重視能力為「找問題」45.4%、「用現成工具」38.4%、「資料分析」35.6%、「整合服務」35.2%。新加坡採用 AI 企業中 87.6% 回報生產力改善。',
-        globalCase: 'Microsoft「Frontier Firm」混合人機團隊模式興起。',
-        outlook: '「Agent Manager」成為新興關鍵職能，角色型 AI 培訓取代一次性 Prompt 課程。',
-        action: '分層培訓：一般員工學驗證輸出與保密；分析師學語意、Evaluation 與 Orchestration；主管學投資組合與風險責任；IT/Data 負責可觀測性與治理。'
+        short: '垂直變現與合約智慧 CLM',
+        title: '趨勢五：垂直產業深度變現與合約智慧（CLM/IAM）價值重塑，從降本轉向營收止漏',
+        tag: 'Vertical ROI & CLM',
+        color: 'emerald',
+        summary: '企業評核全面對齊損益表（P&L）。高重複單據場域展現遠優於整體 AI 的回本速度，金融、醫療、物流與法務正以直通處理（STP）與簽約後義務追蹤回收流失營收。',
+        metrics: [
+          '跨職能實證（CodeNinety 2026）：文件處理與後勤營運平均 11.0 個月回本、94% ROI（法務合約因變革期長為 18.2 個月、52% ROI）。',
+          '單位經濟學：AI IDP 將單份處理成本由人工 $6–$15 壓低至 $0.50–$2.00，6 個月內達成 70%–85% STP、錯誤率降至 1%–3%。',
+          '五大產業年省試算：物流海關 $1,080K、金融 $924K、保險 $912K、法務 $804K、醫療事前授權 $726K（未計初期 20%–30% 系統整合費）。',
+          '合約漏損剪刀差：WorldCC 指出合約管理不善平均流失 9.2% 年營收；42% 法務導入 CLM 卻僅 14% 啟用 AI，約半數初次導入失敗。'
+        ],
+        cases: 'BFSI（KYC 縮時 70%–80%、抵押核貸縮至 15–30 天；產險 95% 具 STP 潛力但僅 7% 保險商達規模化）；醫療事前授權由 3–5 天縮至 4 小時內；CLM 串接財務系統平均領先同業 5.4% 合約價值。',
+        strategy: '金融保險決勝於將 STP 推向 98% 以上以減少百萬頁下的例外審核量；CLM 須打破跨部門訴求衝突，優先打通 CRM/ERP 雙向資料流並延伸至簽約後義務與續約追蹤。'
       }
     ];
 
-    const ROADMAP_DATA = [
-      { phase: '基礎與治理', task: 'AI use-case / ROI 盤點', start: '2027-01', duration: '2 個月', startIdx: 0, span: 2 },
-      { phase: '基礎與治理', task: 'AI inventory 與風險分級', start: '2027-01', duration: '3 個月', startIdx: 0, span: 3 },
-      { phase: '基礎與治理', task: 'Semantic layer 與資料品質', start: '2027-02', duration: '5 個月', startIdx: 1, span: 5 },
-      { phase: '基礎與治理', task: 'FinOps 與 evaluation 基線', start: '2027-03', duration: '4 個月', startIdx: 2, span: 4 },
-      { phase: 'Production', task: '對話式 BI 與 RAG 正式上線', start: '2027-05', duration: '4 個月', startIdx: 4, span: 4 },
-      { phase: 'Production', task: '低風險 Agent 工作流', start: '2027-06', duration: '4 個月', startIdx: 5, span: 4 },
-      { phase: 'Production', task: '多模態／非結構資料分析', start: '2027-07', duration: '4 個月', startIdx: 6, span: 4 },
-      { phase: 'Scale', task: 'Multi-agent 跨系統協作', start: '2027-09', duration: '5 個月', startIdx: 8, span: 5 },
-      { phase: 'Scale', task: 'Real-time decision intelligence', start: '2027-10', duration: '5 個月', startIdx: 9, span: 5 },
-      { phase: 'Scale', task: '企業級治理與成本最佳化', start: '2027-09', duration: '7 個月', startIdx: 8, span: 7 }
-    ];
-
-    const REFERENCES_LIST = [
-      'Gartner Forecasts AI Infrastructure Spending to Represent 59% of Total Global AI Spending in 2027',
-      'IDC VRT in partnership with Google Cloud & Snowflake - event.idc.com',
-      'AI use by individuals surges across the OECD as adoption by firms continues to expand',
-      '經濟部電子報 - 中華民國經濟部 (Ministry of Economic Affairs, R.O.C.) 全球資訊網',
-      'Gartner Identifies the Top Trends for Data and Analytics',
-      'Gartner Says Worldwide AI Spending Will Total $2.5 Trillion in 2026',
-      'Gartner Predicts 40% of Enterprise Apps Will Feature Task-Specific AI Agents by 2026, Up from Less Than 5% in 2025',
-      'What Salesforce Learned from Its First Year Using Agentforce',
-      'AI Agent Success Hinges on Reliability, Not Autonomy',
-      'Forecast Analysis: Analytic Platforms (Gartner)',
-      'Agentic Analytics Report: MIT Technology Review | Snowflake',
-      'Gartner Says Lack of Semantics Causes Inaccurate AI Agents and Wasted Spending',
-      'From enterprise context to action: Genie Agents now analyze more data sources to transform your work | Databricks Blog',
-      'Gartner Announces Top Predictions for Data and Analytics in 2026',
-      'momo 攜手台灣微軟打造新一代智能客服 - Source Asia',
-      'Far Eastern International Bank case study | Google Cloud',
-      'Gartner Forecasts Worldwide AI Platforms and Models Market to Grow 63% in 2026',
-      '主持「國家人工智慧戰略特別委員會」首次會議 卓揆：積極建構主權AI',
-      'Timeline for the Implementation of the EU AI Act | AI Act Service Desk',
-      '立法院：《人工智慧基本法》三讀與施行資訊',
-      'NIST Artificial Intelligence Risk Management Framework: Generative AI Profile',
-      'Top Trends in Data and Analytics for 2026 (Gartner)',
-      'AI基礎設施建置擴大 115年第3季電腦及資訊服務業營業額年增近2成｜數位產業署 moda',
-      'The state of AI in 2026: On the road to ROI (McKinsey)',
-      'BigGo accelerates AI product launch by 50% using AWS | AWS Case Study',
-      '立法院：2025 台灣產業 AI 化調查引述報告',
-      '2025: The year the Frontier Firm is born (Microsoft Work Trend Index)',
-      'State of AI Adoption in Singapore (IMDA Singapore Digital Economy Report 2026)',
-      'Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027',
-      'Top Strategic Technology Trends for 2027 | Gartner',
-      'Digital technology diffusion and the economy: OECD Digital Economy and Society Outlook 2026',
-      'Regulation - EU - 2024/1689 - EN - EUR-Lex'
-    ];
-
-    // =========================================================================
-    // 2. MERMAID DIAGRAMS DEFINITIONS
-    // =========================================================================
     const MERMAID_DIAGRAMS = {
-      ecosystem: {
-        description: '本架構圖呈現 2027 年十大趨勢之間的系統依存關係：底層由融合式資料平台、即時串流與多模態資料支撐，經由「企業語意層」統一商業脈絡，再透過「多模型路由」驅動上層「對話式 BI」與「多代理系統」，全程受「執行期 AI 治理」與「AI FinOps」雙重約束，最終由「人機協作」轉化為真實 EBIT 收益。',
+      blueprint: {
+        description: '整合趨勢一至趨勢四的 2027 企業智慧文件 AI 混合參考架構：前置多層鑑識防偽與零外洩 PII 遮蔽，中段以 FinOps 智慧路由器依複雜度分流至「標準高頻通道」或「複雜高值通道」，末端經由像素級座標框溯源與 HITL 進入核心系統，並以回饋閉環持續優化。',
         code: `flowchart TB
-    subgraph L1["1. 資料與平台基礎層 (AI-Ready Data Foundation)"]
-      T8["趨勢八：Lakehouse / 融合式資料平台<br/>(少搬移、統一 Catalog 與權限)"]
-      T4["趨勢四：即時資料串流<br/>(Event Streaming & Freshness)"]
-      T5["趨勢五：多模態與非結構化資料<br/>(PDF / 合約 / 語音 / 影像)"]
+    IN["多元文件匯入<br/>(PDF / 掃描件 / 影像 / 合約 / 報關單)"] --> DEF
+
+    DEF["第一道防線：多層鑑識防偽 & 零外洩自動 PII 遮蔽<br/>(產製器字串檢查 / ELA 像素鑑識 / 高召回率遮蔽)"] --> ROUTER
+
+    ROUTER{"FinOps<br/>複雜度智慧路由器<br/>(80/20 成本護欄)"}
+
+    ROUTER -->|"標準高頻通道 (低成本 ~80%)"| STD
+    ROUTER -->|"複雜高值通道 (深推理 ~20%)"| CMP
+
+    subgraph STD["標準高頻通道 ($0.04–$1.50 / 千頁)"]
+      S1["地端輕量 VLM / SLM<br/>(PaddleOCR-VL 0.9B / 1B–14B)"]
+      S2["確定性規則與 RPA<br/>(固定欄位核對 / 過帳)"]
+      S1 --> S2
     end
 
-    subgraph L2["2. 企業脈絡與模型層 (Context & Model Routing)"]
-      T3["趨勢三：企業語意層 & GraphRAG<br/>(準確率 +80%、成本 -60%)"]
-      T6["趨勢六：多模型路由與主權 AI<br/>(Foundation 81% + DSLM / TAIDE)"]
+    subgraph CMP["複雜高值通道 ($10–$20 / 千頁)"]
+      C1["視覺原生 RAG<br/>(ColQwen2.5 / EVIE 頁面向量)"]
+      C2["代理式推理與企業上下文平台<br/>(跨檔比對 / 例外裁決)"]
+      C1 --> C2
     end
 
-    subgraph L3["3. 商業應用與執行層 (Intelligence & Action)"]
-      T2["趨勢二：生成式 / 對話式 BI<br/>(Conversation + Dashboard + Action)"]
-      T1["趨勢一：Agentic AI 與多代理協作<br/>(規劃、呼叫工具、端到端執行)"]
-    end
+    STD --> TRUST
+    CMP --> TRUST
 
-    subgraph L4["4. 橫切治理與價值實現層 (Control & Value)"]
-      T7["趨勢七：Runtime AI 治理<br/>(Agent Identity / Audit / EU AI Act)"]
-      T9["趨勢九：AI FinOps 與單位經濟學<br/>(Cost per Successful Task)"]
-      T10["趨勢十：人機協作與 Agent Manager<br/>(驗證輸出、流程重設 → EBIT)"]
-    end
+    TRUST["可驗證信任層：像素級座標框溯源 & 信心分流 / 人工覆核 (HITL)<br/>(低信心強制拒答 Abstention，減少 30%–60% 幻覺)"] --> CORE
 
-    T8 --> T3
-    T4 --> T3
-    T5 --> T3
-    T3 --> T6
-    T6 --> T2
-    T6 --> T1
-    T2 --> T10
-    T1 --> T10
-    T7 -.->|"權限 / 稽核 / Kill Switch"| T1
-    T7 -.->|"合規閘門"| T6
-    T9 -.->|"預算上限 / 模型路由"| T6
-    T9 -.->|"ROI 檢核"| T1`
+    CORE["企業核心執行與不可竄改稽核日誌<br/>(ERP / CLM / 理賠系統 / EHR / Append-only Logs)"]
+    CORE -.->|"人工修正沉澱與持續回饋優化"| DEF`
       },
-      agentflow: {
-        description: '依據 Gartner「可靠性優先於全面自治」原則與中國信託銀行七 Agent COBOL 管線經驗，企業導入 Agentic AI 應建立三級風險分級、Quality Gate、獨立 Agent Identity 與人工介入（Human Override）機制。',
+      compliance: {
+        description: '面對 C2PA 與 AI 浮水印在截圖、開源本地生成與類比翻拍下全面失效的盲區，企業須於 2027 年 12 月 2 日歐盟 AI 法案 Annex III 生效前，建置涵蓋防偽鑑識、座標溯源與複合代理身分的可驗證信任鏈。',
         code: `flowchart LR
-    A["商業任務觸發<br/>(自然語言 / 事件串流)"] --> B{"風險分級與<br/>權限檢查 (IAM)"}
-    B -->|"第一級：低風險查詢<br/>(資料蒐集 / 摘要)"| C["受控語意層查詢<br/>+ 頁面級 Citation"]
-    B -->|"第二級：可逆操作<br/>(草稿 / 工單 / 測試)"| D["多代理協作執行<br/>(Supervisor + 專責 Agents)"]
-    B -->|"第三級：高風險不可逆<br/>(資金 / 合約 / 核貸)"| E["強制人工審核<br/>(Human-in-the-Loop)"]
-
-    C --> F["Quality Gate &<br/>Evaluation 檢核"]
-    D --> F
-    E -->|"核准授權"| F
-    E -->|"駁回 / 停止"| K["Kill Switch 終止<br/>並記錄異常"]
-
-    F -->|"通過"| G["寫入 Audit Trail<br/>& 計算 FinOps 成本"]
-    F -->|"退化 / 逾時"| H["自動回退 / 人工接管"]
-    G --> I["輸出商業行動與 KPI<br/>(成功率 / 週期 / 單位成本)"]`
+    DOC["外部提交文件<br/>(發票 / 身分證 / 薪資單 / 合約)"] --> M1["檢查 C2PA / 浮水印<br/>(僅作輔助，無標記≠偽造)"]
+    M1 --> M2["多層鑑識引擎<br/>(PDF 產製器 / ELA 壓縮誤差 / 字體錯位)"]
+    M2 --> M3["商業邏輯與外部名錄核對<br/>(稅率加總 / 開立機構交叉查核)"]
+    M3 -->|"發現偽造異常"| REJ["阻斷交易並觸發<br/>資安/防詐欺事件通報"]
+    M3 -->|"通過防偽"| PII["高召回率 PII 自動遮蔽<br/>(目標趨近 99.999% + 抽檢)"]
+    PII --> CIT["AI 解析與嚴格引用契約<br/>(綁定頁碼 + Bounding-Box 座標)"]
+    CIT -->|"信心達標"| AUTO["直通處理 (STP) 寫入不可竄改日誌"]
+    CIT -->|"缺乏佐證 / 低信心"| HITL["強制拒答 → 人工覆核 (HITL)<br/>符合 EU AI Act Annex III 監督要求"]`
       },
-      gantt: {
-        description: '完整對應報告之 18 個月三階段企業實施路線圖（2027 年 1 月至 2028 年 3 月），遵循「先基礎與治理 → 再 Production 上線 → 最後 Scale 規模化自治」的演進順序。',
+      roadmap: {
+        description: '依據 2027 企業落地五步行動清單規劃之年度執行甘特圖，確保於 2027 年第三季前完成合規與可驗證信任基礎設施，穩健迎接 2027 年 12 月 2 日歐盟 AI 法案高風險大限。',
         code: `gantt
-    title 2027-2028 企業 BI 與商業 AI 18 個月實施路線圖
+    title 2027 企業智慧文件 AI 落地五步行動時程
     dateFormat  YYYY-MM
     axisFormat  %Y-%m
 
-    section 基礎與治理
-    AI use-case / ROI 盤點           :a1, 2027-01, 60d
-    AI inventory 與風險分級          :a2, 2027-01, 90d
-    Semantic layer 與資料品質        :a3, 2027-02, 150d
-    FinOps 與 evaluation 基線        :a4, 2027-03, 120d
+    section 步驟一：高價值試點與盲測
+    選定單一高價值流程與鎖定基線 (90天試點) :a1, 2027-01, 90d
+    抽取 200-500 份繁中棘手單據盲測驗收      :a2, 2027-01, 60d
 
-    section Production 正式上線
-    對話式 BI 與 RAG 正式上線         :p1, 2027-05, 120d
-    低風險 Agent 工作流              :p2, 2027-06, 120d
-    多模態／非結構資料分析            :p3, 2027-07, 120d
+    section 步驟二：FinOps 與系統整合
+    建置 80/20 分層推論路由與月度預算護欄    :b1, 2027-03, 90d
+    投入 20-30% 預算完成 ERP/CRM/EHR 整合   :b2, 2027-04, 120d
 
-    section Scale 規模化與自治
-    Multi-agent 跨系統協作           :s1, 2027-09, 150d
-    Real-time decision intelligence :s2, 2027-10, 150d
-    企業級治理與成本最佳化            :s3, 2027-09, 210d`
+    section 步驟三：合規與可驗證信任 (Q3 前完成)
+    部署多層防偽鑑識與高召回率 PII 遮蔽      :c1, 2027-05, 90d
+    建立座標溯源、代理複合身分與稽核日誌     :c2, 2027-06, 90d
+
+    section 步驟四：規模化與法規大限
+    分階段上線與人機回饋閉環納入長期 KPI     :d1, 2027-08, 120d
+    歐盟 AI 法案 Annex III 強制合規生效      :milestone, m1, 2027-12, 0d`
       }
     };
 
+    const VENDOR_MATRIX = [
+      {
+        category: '全棧企業級 IDP 領導平台',
+        vendors: 'ABBYY Vantage（2026 Gartner MQ 領導者、200+ 預訓練類型）、Hyperscience（Gartner 四項用例三項奪冠）、Tungsten TotalAgility 2026.1（FedRAMP High）',
+        strengths: '成熟人機協作（HITL）、完整合規稽核軌跡、支援地端／混合雲與高度變異及手寫單據；適合大型金融、保險、醫療與公部門。',
+        risks: '總持有成本與建置週期較高；既有 ABBYY FlexiCapture 客戶須規劃向 Vantage 遷移時程。'
+      },
+      {
+        category: 'RPA 與代理編排整合平台',
+        vendors: 'UiPath IXP + Maestro（連續兩年 Gartner MQ 領導者）、Automation Anywhere、Appian',
+        strengths: '單一控制平面串聯文件擷取、RPA 機器人、AI 代理與無 API 舊系統，與既有自動化投資高度互補。',
+        risks: '授權與用量池計費結構複雜；對尚未導入該 RPA 生態之企業而言切入門檻偏高。'
+      },
+      {
+        category: '垂直應用與內容雲原生嵌入',
+        vendors: 'Coupa（併購 Rossum）、DocuSign IAM、Hyland（自然語言設流程）、Box AI Studio、Adobe Acrobat Studio、OpenText',
+        strengths: '原生嵌入既有支出管理、電子簽章或企業內容雲權限架構內，商業用戶可快速啟動並降低系統切換阻力。',
+        risks: '跨系統泛用度受限於母平台生態；處理特殊複雜單據之彈性可能不及專用引擎。'
+      },
+      {
+        category: '開發者專用解析 API 與公有雲基礎層',
+        vendors: 'LlamaParse (OCRia-1)、Extend、Reducto、Azure Content Understanding (Foundry)、Google Document AI、AWS Textract / Bedrock',
+        strengths: '按頁／按量計費、便於整合自研 AI 系統；專用新創 API 在跨頁表格、圖表還原與座標框溯源顯著領先傳統雲端 OCR。',
+        risks: '須由內部工程團隊自建例外審核介面與合規稽核鏈；高用量場景下須嚴防推論帳單失控。'
+      },
+      {
+        category: '開源輕量 VLM 與視覺檢索自建',
+        vendors: 'PaddleOCR-VL-1.6 (0.9B)、LightOnOCR-3 (4B)、Chandra OCR 2、ColQwen2.5 / EVIE',
+        strengths: 'Apache 2.0 / MIT 授權零軟體費、單卡 GPU 可跑、支援氣隙零資料外流、百萬頁純算力邊際成本極低（$0.04/千頁）。',
+        risks: '須自行承擔 MLOps 維運、繁體中文實測微調與多向量索引儲存工程成本，且無商業 SLA 擔保。'
+      }
+    ];
+
+    const REGULATION_MATRIX = [
+      { milestone: '歐盟 AI 法案：禁止類實踐', date: '2025/02（已生效）', status: 'active', scope: '禁止特定高侵害性 AI 應用實踐。', context: '作為合規底線紅線，已全面具執法效力。' },
+      { milestone: '歐盟 AI 法案：GPAI 罰則與第 50 條透明度', date: '2026/08/02（已生效）', status: 'active', scope: '通用 AI 模型罰則啟動；AI 生成或深度偽造內容須符合透明度揭露規定。', context: '2025 歐洲 16 國 GDPR 罰款約 12 億歐元、外洩通報年增 22%（日均 443 件）。' },
+      { milestone: '歐盟簡化套件：浮水印與 Prohibition 9', date: '2026/12/02（已生效）', status: 'active', scope: 'AI 生成內容標記與浮水印規則及新增禁止條款正式生效。', context: '驅動企業於文件輸出端建立來源標記與版本留痕機制。' },
+      { milestone: '歐盟 AI 法案：獨立高風險 AI（Annex III）', date: '2027/12/02（關鍵大限）', status: 'critical', scope: '涵蓋就業招募篩選等獨立高風險決策流程；強制執行日誌、HITL、事件通報與 FRIA。', context: '經 Digital Omnibus 展延 16 個月，2027 全年為跨國企業合規工程最終衝刺窗口。' },
+      { milestone: '歐盟 AI 法案：嵌入式受監管產品（Annex I）', date: '2028/08/02', status: 'upcoming', scope: '內嵌於既有歐盟安全法規產品內之高風險 AI 系統。', context: '受監管硬體與醫療器材關聯文件系統之長程合規節點。' },
+      { milestone: '台灣金融業 AI 治理與攻擊防禦規範', date: '2024/06 起持續強化', status: 'active', scope: '金管會《金融業運用 AI 指引》（六大核心原則）與《應對 AI 攻擊挑戰與策略建議》；數發部風險分類框架 2026/07 生效。', context: '呼應全球 2025 AML 罰款破 60 億美元，金融 KYC 與授信文件須具完整可追溯性。' }
+    ];
+
+    const FRAUD_MATRIX = [
+      { scenario: '商業繪圖模型直接生成並原檔上傳', c2pa: '有效（清單完整）', watermark: '有效（訊號存在）', forensic: '有效：同步偵測 AI 生成紋理與中繼資料異常' },
+      { scenario: '生成後經「截圖」或通訊軟體轉傳', c2pa: '失效（憑證遺失）', watermark: '多數失效（重編碼破壞）', forensic: '有效：偵測壓縮異常、產製器字串（Canva/Word）與排版破綻' },
+      { scenario: '本地端開源權重模型生成（無浮水印模組）', c2pa: '失效（從未寫入）', watermark: '失效（從未嵌入）', forensic: '有效：獨立偵測生成偽影與字體一致性' },
+      { scenario: '合法文件遭人工篡改數字（未經 AI 生成）', c2pa: '可能誤判為有效', watermark: '不適用', forensic: '有效：偵測字體錯位、像素修補痕跡、帳務加總與稅率矛盾' },
+      { scenario: '偽造檔經「列印—掃描—翻拍」類比洗白', c2pa: '失效（類比清除）', watermark: '失效（類比清除）', forensic: '有效：偵測重取樣模式、缺失數位原生軌跡並觸發開立機構核對' }
+    ];
+
+    const PLAYBOOK_STEPS = [
+      {
+        step: 'STEP 01',
+        title: '以「單一高價值流程」啟動 90 天可驗證試點',
+        desc: '篩選單據量最高、人工成本最重或合規風險最迫切的 1 至 2 條流程（如應付帳款三方核對、KYC、保險理賠或醫療事前授權），上線前鎖定耗時、單位成本、錯誤率與 STP 基準線，並預留 20%–30% 預算投入下游 ERP/CRM/EHR 的 API 整合。',
+        kpi: '對齊成功試點指標：高階贊助 84.8%｜事前量化目標 78.8%'
+      },
+      {
+        step: 'STEP 02',
+        title: '以企業自有「最棘手真實文件」進行盲測驗收',
+        desc: '抽取 200 至 500 份涵蓋繁體中文混排、跨頁表格、印章重疊、手寫塗改與手機低光翻拍的實際單據，同步實測開源輕量 VLM／視覺檢索與商業 IDP／專用 API 的欄位準確率、格式還原度與每千頁總持有成本，切勿僅憑英文公開榜單決策。',
+        kpi: '避免 Real5 物理退化與繁中手寫盲區'
+      },
+      {
+        step: 'STEP 03',
+        title: '落實 FinOps 分層推論路由與成本護欄',
+        desc: '依盲測結果分級文件難度，將穩定規則型步驟維持於確定性自動化或低成本本地模型，僅讓高複雜度跨檔推理與例外案件觸發高階代理，同時為每條工作流設定月度 Token 預算上限與異常告警。',
+        kpi: '目標：80% 標準通道 + 20% 複雜代理，嚴防 500 倍單價失控'
+      },
+      {
+        step: 'STEP 04',
+        title: '於 2027 年第三季前完成合規與可驗證信任基礎設施建置',
+        desc: '對標 2027 年 12 月 2 日歐盟 AI 法案 Annex III 生效日及台灣金管會 AI 指引，全面補齊多層文件防偽鑑識、像素級座標溯源、高召回率 PII 自動遮蔽、AI 代理複合身分權限管理與不可竄改執行日誌。',
+        kpi: '減少 30%–60% 無根據陳述｜防範 25% 代理權限資安風險'
+      },
+      {
+        step: 'STEP 05',
+        title: '將變革管理與「人＋AI」回饋閉環列為長期 KPI',
+        desc: '參照 Gartner 研究（分階段上線之用戶滿意度較一次性全面推行高出 40%–60%），持續追蹤系統外繞道率、人工覆核修正頻率與 AI 建議採納率，將每筆人工修正沉澱回企業上下文平台，形成可複製的組織競爭壁壘。',
+        kpi: '消弭 CLM 50% 初次導入失敗與 61% 人工挖掘落差'
+      }
+    ];
+
+    const KEY_REFERENCES = [
+      'Gartner Magic Quadrant for Intelligent Document Processing (2025/2026) & 2027 Strategic Tech Trends',
+      'Market Research Future / Grand View Research / GMI / Mordor / Straits / FMI / Precedence IDP Reports',
+      'Forrester Q2 2026 DMAP & Agentic AI Rollback Predictions (2027)',
+      'CodeNinety: 2026 Enterprise AI ROI & Payback Study',
+      'LlamaIndex ParseBench (Tables & Charts) / Roboflow OmniDocBench v1.6 / ViDoRe Benchmark',
+      'Spheron Network: ColPali & Multimodal Document RAG on GPU Cloud / arXiv DocFS & Real5-OmniDocBench',
+      'EU AI Act Digital Omnibus (Regulation (EU) 2026/1744) — Annex III Deadline Dec 2, 2027',
+      '台灣金管會《金融業運用人工智慧（AI）指引》與數發部《人工智慧風險分類框架》',
+      'IBM 2026 資料外洩成本報告 / Sumsub 2026 詐欺趨勢 / iProov / Entrust / Accredify',
+      'Presenc AI: 2026 AI Hallucination Rate Benchmarks / Checkfile: C2PA & Watermarking Limits',
+      'Bloomberg Intelligence Agentic AI Outlook (Apr 2026) / SaaSRise (HolmesAI) / Deloitte TMT 2026',
+      'World Commerce & Contracting (WorldCC 2025) / Deloitte & DocuSign 2026 CLM Survey / Unicode.ai Benchmarks'
+    ];
+
     // =========================================================================
-    // 3. STATE MANAGEMENT & HELPERS
+    // 2. STATE & HELPERS
     // =========================================================================
-    let activeMermaidKey = 'ecosystem';
-    let activeTrendId = 1;
-    let selectedCompareIds = [];
     const chartInstances = {};
     const chartViews = {
-      spending: 'total',
-      oecd: 'trend',
-      apac: 'taiwan',
-      roi: 'mckinsey'
+      market: 'consensus',
+      governance: 'pilot',
+      bench: 'omni',
+      trust: 'fraud',
+      finops: 'cost',
+      roi: 'verticals'
     };
+    let activeTrendId = 1;
+    let activeMermaidKey = 'blueprint';
+    let activeMatrixKey = 'vendors';
+    let simTierPrice = 1.5;
+    const completedPlaybookSteps = new Set();
 
-    function isDarkMode() {
+    function isDark() {
       return document.documentElement.classList.contains('dark');
     }
 
-    function showToast(message) {
+    function showToast(msg) {
       const toast = document.getElementById('toast');
-      const msgEl = document.getElementById('toast-msg');
-      msgEl.textContent = message;
+      document.getElementById('toast-msg').textContent = msg;
       toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => {
         toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
-      }, 2600);
+      }, 2500);
     }
 
-    function copyTextToClipboard(text) {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
+    function copyText(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
       try {
         document.execCommand('copy');
         showToast('已複製 Mermaid 語法至剪貼簿！');
-      } catch (err) {
-        showToast('複製失敗，請手動選取語法複製');
+      } catch (e) {
+        showToast('複製失敗，請展開語法手動複製');
       }
-      document.body.removeChild(textarea);
-    }
-
-    function getMaturityBadgeClass(maturity) {
-      const map = {
-        '成熟／重構期': 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300',
-        '快速制度化': 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300',
-        '加速成長': 'bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-300',
-        '成長期': 'bg-brand-100 text-brand-800 dark:bg-brand-900/50 dark:text-brand-300',
-        '成長早期': 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300'
-      };
-      return map[maturity] || 'bg-slate-100 text-slate-700';
+      document.body.removeChild(ta);
     }
 
     // =========================================================================
-    // 4. CHART.JS INTERACTIVE VISUALIZATIONS
+    // 3. CHART.JS INTERACTIVE ENGINE (6 MULTI-VIEW CHARTS)
     // =========================================================================
-    function getChartColors() {
-      const dark = isDarkMode();
+    function getPalette() {
+      const dark = isDark();
       return {
         text: dark ? '#cbd5e1' : '#475569',
         grid: dark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(148, 163, 184, 0.2)',
         tooltipBg: dark ? '#0f172a' : '#1e293b',
-        primary: '#1d90aa',
-        primarySoft: 'rgba(29, 144, 170, 0.85)',
+        blue: '#2563eb',
+        blueSoft: 'rgba(37, 99, 235, 0.45)',
+        cyan: '#06b6d4',
         emerald: '#10b981',
         amber: '#f59e0b',
-        indigo: '#6366f1',
-        rose: '#f43f5e',
-        slate: '#64748b'
+        orange: '#f97316',
+        rose: '#e11d48',
+        slate: '#94a3b8',
+        indigo: '#6366f1'
       };
     }
 
-    function renderChart(chartKey) {
-      const view = chartViews[chartKey];
-      const canvas = document.getElementById(`chart-${chartKey}`);
-      const captionEl = document.getElementById(`caption-${chartKey}`);
-      if (!canvas) return;
-
-      if (chartInstances[chartKey]) {
-        chartInstances[chartKey].destroy();
-      }
-
-      const c = getChartColors();
-      let config = null;
-
-      if (chartKey === 'spending') {
-        if (view === 'total') {
-          captionEl.textContent = 'Gartner 2026 年 11 月預測將 2027 全球 AI 支出由年初版（$3,337B）上修至 $4,050B（年增約 47.5%），單位：十億美元。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['2026 預測', '2027 初版 (2026/01)', '2027 最新版 (2026/11)'],
-              datasets: [{
-                label: '全球 AI 總支出（十億美元）',
-                data: [2746, 3337, 4050],
-                backgroundColor: [c.slate, 'rgba(29, 144, 170, 0.45)', c.primary],
-                borderRadius: 10,
-                maxBarThickness: 64
-              }]
-            },
-            options: baseBarOptions('十億美元', c)
-          };
-        } else if (view === 'breakdown') {
-          captionEl.textContent = '2027 全球 AI 支出主要項目（Gartner 2026/11）：AI 基礎設施 $2,397B（占總額 59%）、AI 服務 $746B、AI 軟體 $649B、Agents/Assistants $67B、GenAI 模型 $51B。註：部分細項口徑重疊或未列全體，不直接加總。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['AI 基礎設施', 'AI 服務', 'AI 軟體', 'Agents & Assistants', 'GenAI Models'],
-              datasets: [{
-                label: '2027 預測支出（十億美元）',
-                data: [2397, 746, 649, 67, 51],
-                backgroundColor: [c.primary, c.indigo, c.emerald, c.amber, c.rose],
-                borderRadius: 8,
-                maxBarThickness: 44
-              }]
-            },
-            options: {
-              ...baseBarOptions('十億美元', c),
-              indexAxis: 'y'
-            }
-          };
-        } else if (view === 'agents') {
-          captionEl.textContent = 'Gartner 預測 AI Agents 與 Assistants 支出將由 2026 年約 300 億美元翻倍成長至 2027 年 670 億美元（+123.3%）。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['2026 預測', '2027 預測'],
-              datasets: [{
-                label: 'Agents & Assistants 支出（十億美元）',
-                data: [30, 67],
-                backgroundColor: ['rgba(16, 185, 129, 0.5)', c.emerald],
-                borderRadius: 10,
-                maxBarThickness: 72
-              }]
-            },
-            options: baseBarOptions('十億美元', c)
-          };
-        }
-      } else if (chartKey === 'oecd') {
-        if (view === 'trend') {
-          captionEl.textContent = 'OECD 企業 AI 使用率由 2023 年 8.7%、2024 年 14.2% 攀升至 2025 年 20.2%（單位：使用 AI 企業占比 %，歷史實績）。';
-          config = {
-            type: 'line',
-            data: {
-              labels: ['2023', '2024', '2025'],
-              datasets: [{
-                label: 'OECD 企業 AI 採用率 (%)',
-                data: [8.7, 14.2, 20.2],
-                borderColor: c.primary,
-                backgroundColor: 'rgba(29, 144, 170, 0.15)',
-                fill: true,
-                tension: 0.3,
-                pointRadius: 6,
-                pointBackgroundColor: c.primary,
-                borderWidth: 3
-              }]
-            },
-            options: baseBarOptions('%', c, 25)
-          };
-        } else {
-          captionEl.textContent = 'OECD 2026 統計顯示大型企業 AI 採用率已達 52.0%，但小型企業僅 17.4%，規模落差高達 34.6 個百分點。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['大型企業', 'OECD 整體平均 (2025)', '小型企業'],
-              datasets: [{
-                label: 'AI 採用率 (%)',
-                data: [52.0, 20.2, 17.4],
-                backgroundColor: [c.primary, c.indigo, c.amber],
-                borderRadius: 10,
-                maxBarThickness: 64
-              }]
-            },
-            options: baseBarOptions('%', c, 60)
-          };
-        }
-      } else if (chartKey === 'apac') {
-        if (view === 'taiwan') {
-          captionEl.textContent = '台灣商業服務業 AI 採用率（經濟部商業署）：2025 實績 31.9%、2026 實績 35.8%（規模化 12.7%＋導入 23.1%）。2027 年 39.7% 為算術線性推估，非官方預測。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['2025 實績', '2026 實績', '2027 基準推估*'],
-              datasets: [{
-                label: '台灣商業服務業採用率 (%)',
-                data: [31.9, 35.8, 39.7],
-                backgroundColor: [c.primary, c.emerald, 'rgba(245, 158, 11, 0.75)'],
-                borderRadius: 10,
-                maxBarThickness: 64
-              }]
-            },
-            options: baseBarOptions('%', c, 45)
-          };
-        } else if (view === 'singapore') {
-          captionEl.textContent = '新加坡 IMDA《Singapore Digital Economy Report 2026》：2025 年資訊通訊 46.8% 最高，但零售（8.9%→18.9%）與製造業（8.9%→18.0%）年增翻倍。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['資訊通訊', '專業服務', '金融保險', '零售', '製造'],
-              datasets: [{
-                label: '2025 企業 AI 採用率 (%)',
-                data: [46.8, 34.5, 27.6, 18.9, 18.0],
-                backgroundColor: [c.primary, c.indigo, c.emerald, c.amber, c.slate],
-                borderRadius: 8,
-                maxBarThickness: 48
-              }]
-            },
-            options: baseBarOptions('%', c, 55)
-          };
-        } else {
-          captionEl.textContent = '立法院引述 2025 台灣產業 AI 化調查：47% 企業尚未規劃 AI 人才發展策略，最重視的能力為「找出適合用 AI 解決的問題」（45.4%）。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['未規劃人才策略 (缺口)', '找出 AI 適用問題', '使用現成 AI 工具', '資料收集與分析', '整合現成 AI 服務'],
-              datasets: [{
-                label: '受訪企業占比 (%)',
-                data: [47.0, 45.4, 38.4, 35.6, 35.2],
-                backgroundColor: [c.rose, c.primary, c.emerald, c.indigo, c.amber],
-                borderRadius: 8,
-                maxBarThickness: 36
-              }]
-            },
-            options: {
-              ...baseBarOptions('%', c, 55),
-              indexAxis: 'y'
-            }
-          };
-        }
-      } else if (chartKey === 'roi') {
-        if (view === 'mckinsey') {
-          captionEl.textContent = '綜合 McKinsey 2026 與 MIT Tech Review Insights 2026：企業高度加碼投資（60%），但僅 37% 見到 EBIT 正面貢獻、僅 24% 能完整評估所有 Agent 洞察。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: [
-                '描述性洞察優良 (MIT)',
-                '預期明年續增投資 (McK)',
-                '洞察促成改善行動 (MIT)',
-                '處方型洞察優良 (MIT)',
-                '對 EBIT 正面影響 (McK)',
-                '能評估全部洞察 (MIT)',
-                '受營運成本限制 (McK)'
-              ],
-              datasets: [{
-                label: '受訪企業占比 (%)',
-                data: [83, 60, 48, 45, 37, 24, 20],
-                backgroundColor: [c.emerald, c.primary, c.indigo, c.amber, c.primary, c.rose, c.rose],
-                borderRadius: 6,
-                maxBarThickness: 28
-              }]
-            },
-            options: {
-              ...baseBarOptions('%', c, 100),
-              indexAxis: 'y'
-            }
-          };
-        } else {
-          captionEl.textContent = 'IDC（2026 核心 D&A $167.8B、Warehouse/Lakehouse $54.2B、BI $27.4B；2027 廣義 D&A 近 $340B）與 Gartner Analytic Platforms（2025 $48.6B → 2027 算術推估 $64.8B）。註：不同定義不可相加。';
-          config = {
-            type: 'bar',
-            data: {
-              labels: ['IDC 2027 廣義 D&A*', 'IDC 2026 核心 D&A', 'Gartner 2027 分析平台推估', 'IDC 2026 Lakehouse/DW', 'IDC 2026 BI 軟體'],
-              datasets: [{
-                label: '市場支出規模（十億美元）',
-                data: [340, 167.8, 64.8, 54.2, 27.4],
-                backgroundColor: [c.indigo, c.primary, c.amber, c.emerald, c.slate],
-                borderRadius: 8,
-                maxBarThickness: 36
-              }]
-            },
-            options: {
-              ...baseBarOptions('十億美元', c),
-              indexAxis: 'y'
-            }
-          };
-        }
-      }
-
-      chartInstances[chartKey] = new Chart(canvas, config);
-    }
-
-    function baseBarOptions(unit, c, suggestedMax = null) {
+    function baseOpts(unit, p, extra = {}) {
       return {
         responsive: true,
         maintainAspectRatio: false,
+        indexAxis: extra.horizontal ? 'y' : 'x',
         plugins: {
-          legend: { display: false },
+          legend: {
+            display: !!extra.showLegend,
+            labels: { color: p.text, font: { family: 'Inter, Noto Sans TC', size: 11 }, boxWidth: 12 }
+          },
           tooltip: {
-            backgroundColor: c.tooltipBg,
+            backgroundColor: p.tooltipBg,
             padding: 10,
             cornerRadius: 8,
             callbacks: {
               label: (ctx) => {
-                const val = ctx.parsed.y !== undefined && ctx.chart.options.indexAxis !== 'y' ? ctx.parsed.y : ctx.parsed.x;
-                return ` ${ctx.dataset.label}: ${val} ${unit}`;
+                const v = extra.horizontal ? ctx.parsed.x : ctx.parsed.y;
+                return ` ${ctx.dataset.label}: ${extra.prefix || ''}${v}${unit}`;
               }
             }
           }
         },
         scales: {
           x: {
-            ticks: { color: c.text, font: { family: 'Inter, Noto Sans TC', size: 11 } },
-            grid: { color: c.grid, drawBorder: false }
+            beginAtZero: true,
+            suggestedMax: extra.horizontal ? extra.max : undefined,
+            ticks: { color: p.text, font: { family: 'Inter, Noto Sans TC', size: 11 } },
+            grid: { color: p.grid, drawBorder: false }
           },
           y: {
             beginAtZero: true,
-            suggestedMax: suggestedMax || undefined,
-            ticks: { color: c.text, font: { family: 'Inter, Noto Sans TC', size: 11 } },
-            grid: { color: c.grid, drawBorder: false }
+            suggestedMax: !extra.horizontal ? extra.max : undefined,
+            ticks: { color: p.text, font: { family: 'Inter, Noto Sans TC', size: 11 } },
+            grid: { color: p.grid, drawBorder: false }
           }
         }
       };
     }
 
+    function renderChart(key) {
+      const view = chartViews[key];
+      const canvas = document.getElementById(`chart-${key}`);
+      const cap = document.getElementById(`caption-${key}`);
+      if (!canvas) return;
+      if (chartInstances[key]) chartInstances[key].destroy();
+
+      const p = getPalette();
+      let cfg = null;
+
+      if (key === 'market') {
+        if (view === 'consensus') {
+          cap.textContent = '五大主流研究機構對核心 IDP 市場之 2025–2026 估值共識（單位：十億美元），2026 落於 $3.00B–$3.90B（Precedence 估 $4.31B；廣義 Fortune Business Insights 估 $13.33B）。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['Grand View', 'GMI', 'Mordor', 'Straits', 'FMI'],
+              datasets: [
+                { label: '2025 年', data: [3.00, 2.88, 2.69, 2.66, 2.50], backgroundColor: p.slate, borderRadius: 6 },
+                { label: '2026 年 (預估)', data: [3.90, 3.62, 3.17, 3.13, 3.00], backgroundColor: p.blue, borderRadius: 6 }
+              ]
+            },
+            options: baseOpts('B', p, { horizontal: true, showLegend: true, prefix: '$', max: 4.2 })
+          };
+        } else {
+          cap.textContent = '單一統一口徑之 2026–2035 CAGR 對照（MRFR）：印度（21.50%）、NLP（21.15%）、ML/DL（19.85%）與醫療生技（19.35%）遠超全球平均（16.45%），傳統地端（11.75%）落後。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['印度市場', '自然語言處理 NLP', '機器／深度學習', '醫療與生命科學', '亞太區整體', '中小企業 SME', '零售與電商', '全球平均 (基準)', '傳統地端部署'],
+              datasets: [{
+                label: '2026–2035 CAGR',
+                data: [21.50, 21.15, 19.85, 19.35, 18.25, 17.85, 16.80, 16.45, 11.75],
+                backgroundColor: [p.cyan, p.blue, p.blue, p.blue, p.cyan, p.slate, p.slate, '#334155', '#cbd5e1'],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts('%', p, { horizontal: true, max: 25 })
+          };
+        }
+      } else if (key === 'governance') {
+        if (view === 'pilot') {
+          cap.textContent = 'CodeNinety 2026 實證：成功進入量產的專案在高階贊助（84.8% vs 31.1%）與事前量化成功指標（78.8% vs 18.2%）均大幅領先，而 62.4% 停滯試點受困於資料品質缺陷。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['高階主管 (C-Suite) 贊助', '上線前定義量化成功指標', '資料品質缺陷 (停滯主因)'],
+              datasets: [
+                { label: '量產階段試點', data: [84.8, 78.8, 0], backgroundColor: p.blue, borderRadius: 6 },
+                { label: '失敗／停滯試點', data: [31.1, 18.2, 62.4], backgroundColor: p.rose, borderRadius: 6 }
+              ]
+            },
+            options: baseOpts('%', p, { showLegend: true, max: 100 })
+          };
+        } else {
+          cap.textContent = '企業 AI 財務影響分布（CodeNinety 2026）：僅 38.2% 企業見到正向 EBIT 獲利貢獻，43.6% 為成本中性效率提升，18.2% 處於淨負向財務拖累（成本高於回報）。';
+          cfg = {
+            type: 'doughnut',
+            data: {
+              labels: ['正向 EBIT 獲利貢獻 (38.2%)', '成本中性之內部效率提升 (43.6%)', '淨負向財務拖累 (18.2%)'],
+              datasets: [{
+                data: [38.2, 43.6, 18.2],
+                backgroundColor: [p.emerald, p.slate, p.rose],
+                borderWidth: 0,
+                hoverOffset: 6
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '62%',
+              plugins: {
+                legend: { position: 'bottom', labels: { color: p.text, font: { family: 'Inter, Noto Sans TC', size: 11 }, padding: 14 } }
+              }
+            }
+          };
+        }
+      } else if (key === 'bench') {
+        if (view === 'omni') {
+          cap.textContent = 'OmniDocBench v1.6 小模型奇蹟（Roboflow）：僅 0.9B 的 PaddleOCR-VL-1.6（96.34%）參數量僅為 235B 通用大模型 Qwen3-VL（89.78%）的 1/261，準確率反超 +6.56 個百分點。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['PaddleOCR-VL-1.6 (0.9B)', 'MinerU2.5-Pro (1.2B)', 'GLM-OCR (0.9B)', 'Ovis2.6-30B-A3B (30B)', 'Qwen3-VL-235B (235B)'],
+              datasets: [{
+                label: '文件理解準確率',
+                data: [96.34, 95.75, 95.22, 93.70, 89.78],
+                backgroundColor: [p.blue, p.blue, p.blue, p.slate, p.slate],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts('%', p, { horizontal: true, max: 100 })
+          };
+        } else if (view === 'parse') {
+          cap.textContent = 'ParseBench 複雜文件與表格解析基準（LlamaIndex 彙整，註：OCRia-1 為該廠商自家產品）：專用代理式解析器與開源輕量模型全面領先傳統公有雲 OCR API。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['LlamaParse (OCRia-1)', 'LightOnOCR-3 4B', 'Extend', 'Reducto', 'Chandra OCR 2', 'Mistral OCR 4', 'Azure Doc Intel', 'Google Doc AI', 'AWS Textract'],
+              datasets: [
+                { label: '綜合得分', data: [82.83, 75.60, 73.50, 70.87, 70.59, 58.38, 56.76, 48.66, 48.31], backgroundColor: p.blue, borderRadius: 4 },
+                { label: '表格解析', data: [90.90, 83.63, 85.26, 80.20, 89.20, 74.03, 85.97, 54.95, 84.46], backgroundColor: p.cyan, borderRadius: 4 }
+              ]
+            },
+            options: baseOpts(' 分', p, { horizontal: true, showLegend: true, max: 100 })
+          };
+        } else {
+          cap.textContent = 'ViDoRe 視覺文件檢索基準（nDCG@5，Spheron）：跳過 OCR 直接將頁面影像向量化的視覺原生 RAG（ColQwen2.5-7B）在綜合視覺文件（+37pp）與財務 PDF（+22pp）大幅碾壓純文字 RAG。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['綜合視覺文件平均 (財務/簡報/掃描)', '高密度財務 PDF 文件召回'],
+              datasets: [
+                { label: '視覺原生 RAG (ColQwen2.5-7B)', data: [83, 84], backgroundColor: p.blue, borderRadius: 8 },
+                { label: '純文字 RAG (BGE-M3)', data: [46, 62], backgroundColor: p.slate, borderRadius: 8 }
+              ]
+            },
+            options: baseOpts('%', p, { showLegend: true, max: 100 })
+          };
+        }
+      } else if (key === 'trust') {
+        if (view === 'fraud') {
+          cap.textContent = '2025–2026 AI 驅動文件與身分詐欺年增幅（Accredify / iProov / Entrust / Sumsub / IBM）：生物辨識注入（+741%）與數位偽造（+244%）最駭人，人類對高擬真深偽辨識率僅約 25%。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['生物辨識注入攻擊', '數位文件偽造事件', '複雜多步驟身分詐欺', '深偽自拍驗證攻擊', '企業 AI 驅動網攻', '亞太整體詐欺率增幅'],
+              datasets: [{
+                label: '年增幅',
+                data: [741, 244, 180, 58, 56, 16.4],
+                backgroundColor: [p.rose, p.rose, p.rose, p.orange, p.orange, p.amber],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts('%', p, { horizontal: true, prefix: '+' })
+          };
+        } else {
+          cap.textContent = '2026 六大主流模型 RAG 忠實度錯誤率（Presenc AI）：即便頂尖閉源模型仍存 4.2%–5.8% 錯誤（遠高於單純摘要 1.2%–1.6%），強制引用契約可減少 30%–60% 無根據陳述。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['Llama 4 70B (開源)', 'Qwen 3 32B (開源)', 'Llama 4 405B (開源)', 'Gemini 2.5 Pro', 'Claude Sonnet 4.6', 'Claude Opus 4.7'],
+              datasets: [{
+                label: 'RAG 忠實度錯誤率',
+                data: [9.1, 8.4, 7.2, 5.8, 5.5, 4.2],
+                backgroundColor: [p.slate, p.slate, p.slate, p.blue, p.blue, p.blue],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts('%', p, { horizontal: true, max: 10 })
+          };
+        }
+      } else if (key === 'finops') {
+        if (view === 'cost') {
+          cap.textContent = '每千頁商業文件處理單價（USD）：由高階代理式抽取（$20.00）至自建 GPU 視覺檢索索引（$0.04，不含工程與閒置）存在 500 倍價差，凸顯分層推論路由的財務關鍵性。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['Extend 高階代理', 'LlamaParse 代理 / Textract 表格', 'Reducto 溯源 / Azure&Google 版面', 'LlamaParse 經濟層', 'Mistral OCR 4 API', '公有雲基礎純文字 OCR', '自建 GPU 視覺索引 (ColQwen2.5)'],
+              datasets: [{
+                label: '每千頁處理成本',
+                data: [20.00, 15.00, 10.00, 4.50, 4.00, 1.50, 0.04],
+                backgroundColor: [p.rose, p.orange, p.blue, p.cyan, p.cyan, p.cyan, p.emerald],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts(' / 千頁', p, { horizontal: true, prefix: '$', max: 22 })
+          };
+        } else {
+          cap.textContent = '2026 企業 AI 預算支出結構（CodeNinety）：企業平均投入 7.2% IT 預算於 AI（前 10% 達 14.8%），其中「模型推論與 API 消耗」（34.2%）已超越資料工程與軟體授權居冠。';
+          cfg = {
+            type: 'doughnut',
+            data: {
+              labels: ['模型推論與 API 消耗 (34.2%)', '資料準備與管線工程 (28.6%)', '供應商 SaaS 與平台授權 (21.4%)', '客製化模型訓練與微調 (15.8%)'],
+              datasets: [{
+                data: [34.2, 28.6, 21.4, 15.8],
+                backgroundColor: [p.orange, p.blue, p.cyan, p.slate],
+                borderWidth: 0,
+                hoverOffset: 6
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '60%',
+              plugins: {
+                legend: { position: 'bottom', labels: { color: p.text, font: { family: 'Inter, Noto Sans TC', size: 11 }, padding: 12 } }
+              }
+            }
+          };
+        }
+      } else if (key === 'roi') {
+        if (view === 'verticals') {
+          cap.textContent = '五大垂直領域導入 AI IDP 預估年省金額（Unicode.ai 基準模型推算，未計初期 20%–30% 下游系統整合費）：物流海關（1.5 萬份/月）年省上看 $1,080K，高單價法務合約（僅 1 千份/月）亦可省 $804K。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['物流與海關 (提單/報關)', '金融服務 (發票/採購)', '保險業 (理賠審核)', '法務 (合約審閱/DD)', '醫療保健 (事前授權)'],
+              datasets: [{
+                label: '預估年省金額',
+                data: [1080, 924, 912, 804, 726],
+                backgroundColor: [p.blue, p.blue, p.blue, p.cyan, p.emerald],
+                borderRadius: 6
+              }]
+            },
+            options: baseOpts('K', p, { horizontal: true, prefix: '$', max: 1200 })
+          };
+        } else {
+          cap.textContent = '企業五大職能導入 AI 實證績效（CodeNinety 2026）：文件處理與後勤營運以 11.0 個月平均回收期與 94% 平均 ROI 穩居前三，法務合約因跨部門變革週期長為 18.2 個月與 52% ROI。';
+          cfg = {
+            type: 'bar',
+            data: {
+              labels: ['客服分流', '軟體工程/QA', '文件與後勤營運', '行銷個人化', '法務合約分析'],
+              datasets: [
+                { label: '平均 ROI (%)', data: [142, 118, 94, 65, 52], backgroundColor: p.emerald, borderRadius: 6 },
+                { label: '平均回收期 (月)', data: [7.2, 9.5, 11.0, 15.4, 18.2], backgroundColor: p.amber, borderRadius: 6 }
+              ]
+            },
+            options: baseOpts('', p, { showLegend: true })
+          };
+        }
+      }
+
+      chartInstances[key] = new Chart(canvas, cfg);
+    }
+
     function renderAllCharts() {
-      ['spending', 'oecd', 'apac', 'roi'].forEach(renderChart);
+      ['market', 'governance', 'bench', 'trust', 'finops', 'roi'].forEach(renderChart);
     }
 
     // =========================================================================
-    // 5. MERMAID RENDERING ENGINE (Safe on Theme & Tab Switch)
+    // 4. INTERACTIVE FINOPS SIMULATOR
     // =========================================================================
-    async function renderMermaidDiagram(key) {
+    function updateFinOpsSimulator() {
+      const pagesWan = Number(document.getElementById('sim-pages').value); // 萬頁
+      const complexPct = Number(document.getElementById('sim-complex').value); // %
+      const thousands = pagesWan * 10; // 千頁數
+
+      document.getElementById('sim-pages-val').textContent = `${pagesWan} 萬頁 / 月`;
+      document.getElementById('sim-complex-val').textContent = `${complexPct}%`;
+
+      const agentRate = 15.0; // $15 / 千頁
+      const allAgentMonthly = thousands * agentRate;
+      const tieredMonthly = thousands * ((complexPct / 100) * agentRate + ((100 - complexPct) / 100) * simTierPrice);
+      const annualSave = (allAgentMonthly - tieredMonthly) * 12;
+      const savePct = allAgentMonthly > 0 ? ((allAgentMonthly - tieredMonthly) / allAgentMonthly) * 100 : 0;
+
+      const fmt = (n) => '$' + Math.round(n).toLocaleString('en-US');
+      document.getElementById('sim-all-agent').textContent = fmt(allAgentMonthly);
+      document.getElementById('sim-tiered').textContent = fmt(tieredMonthly);
+      document.getElementById('sim-annual-save').textContent = fmt(annualSave);
+      document.getElementById('sim-save-pct').textContent = `降本幅度：${savePct.toFixed(1)}%`;
+    }
+
+    // =========================================================================
+    // 5. TOP 5 TRENDS DEEP DIVE
+    // =========================================================================
+    function renderTrendTabs() {
+      const container = document.getElementById('trend-tabs');
+      container.innerHTML = TRENDS_DATA.map(t => {
+        const active = t.id === activeTrendId;
+        return `
+          <button type="button" onclick="selectTrend(${t.id})" class="text-left p-3.5 rounded-xl border transition-all ${
+            active
+              ? 'bg-brand-600 text-white border-brand-600 shadow-md shadow-brand-600/20'
+              : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-brand-400'
+          }">
+            <div class="text-[11px] font-mono font-bold ${active ? 'text-cyan-200' : 'text-brand-600 dark:text-brand-400'}">TREND 0${t.id}</div>
+            <div class="text-xs sm:text-sm font-bold mt-1 leading-snug">${t.short}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectTrend(id) {
+      activeTrendId = id;
+      renderTrendTabs();
+      renderTrendDetail();
+    }
+
+    function renderTrendDetail() {
+      const t = TRENDS_DATA.find(x => x.id === activeTrendId);
+      const panel = document.getElementById('trend-detail');
+      if (!t) return;
+
+      panel.innerHTML = `
+        <div class="bg-gradient-to-r from-slate-900 to-brand-950 text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-cyan-500/20 text-cyan-200 border border-cyan-400/30">TREND 0${t.id} / 05</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/15 text-white">${t.tag}</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">${t.title}</h3>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="selectTrend(${t.id > 1 ? t.id - 1 : 5})" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition-colors" aria-label="上一趨勢">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button type="button" onclick="selectTrend(${t.id < 5 ? t.id + 1 : 1})" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition-colors" aria-label="下一趨勢">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="lg:col-span-2 space-y-5">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed font-medium">${t.summary}</p>
+            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 p-5">
+              <div class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-3 flex items-center gap-1.5">
+                <i data-lucide="bar-chart-2" class="w-4 h-4"></i>
+                關鍵量化實證數據
+              </div>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                ${t.metrics.map(m => `<li class="flex items-start gap-2"><span class="text-brand-500 mt-1">•</span><span>${m}</span></li>`).join('')}
+              </ul>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200/70 dark:border-indigo-800/50 p-4">
+              <div class="text-xs font-bold text-indigo-800 dark:text-indigo-300 flex items-center gap-1.5 mb-1.5">
+                <i data-lucide="building-2" class="w-4 h-4"></i>
+                代表平台與產業實例
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${t.cases}</p>
+            </div>
+            <div class="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-800/50 p-4">
+              <div class="text-xs font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5 mb-1.5">
+                <i data-lucide="compass" class="w-4 h-4"></i>
+                2027 架構與投資決策要點
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${t.strategy}</p>
+            </div>
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 6. MERMAID RENDERER
+    // =========================================================================
+    async function renderMermaid(key) {
       activeMermaidKey = key;
       const item = MERMAID_DIAGRAMS[key];
       const stage = document.getElementById('mermaid-stage');
-      const desc = document.getElementById('mermaid-description');
-      const codeEl = document.getElementById('mermaid-code-content');
+      document.getElementById('mermaid-desc').textContent = item.description;
+      document.getElementById('mermaid-code-content').textContent = item.code;
 
-      desc.textContent = item.description;
-      codeEl.textContent = item.code;
-
-      // Update tab button styles
       document.querySelectorAll('.mermaid-tab-btn').forEach(btn => {
-        const isActive = btn.dataset.mermaid === key;
-        if (isActive) {
+        if (btn.dataset.mermaid === key) {
           btn.className = 'mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white shadow-sm transition-all';
         } else {
           btn.className = 'mermaid-tab-btn shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all';
@@ -1377,369 +1328,249 @@
       try {
         mermaid.initialize({
           startOnLoad: false,
-          theme: isDarkMode() ? 'dark' : 'default',
+          theme: isDark() ? 'dark' : 'default',
           securityLevel: 'loose',
           fontFamily: 'Inter, Noto Sans TC, sans-serif',
-          flowchart: { curve: 'basis', padding: 15 },
+          flowchart: { curve: 'basis', padding: 14 },
           gantt: { fontSize: 12, barHeight: 24, barGap: 6 }
         });
-        const uniqueId = `mmd-${key}-${Date.now()}`;
-        const { svg } = await mermaid.render(uniqueId, item.code);
+        const { svg } = await mermaid.render(`mmd-idp-${key}-${Date.now()}`, item.code);
         stage.innerHTML = svg;
-      } catch (error) {
-        console.error('Mermaid render error:', error);
-        stage.innerHTML = `<div class="text-xs text-rose-500 p-4">圖表渲染發生錯誤，請點擊「檢視語法」檢視原始 Mermaid 定義。</div>`;
+      } catch (err) {
+        console.error(err);
+        stage.innerHTML = `<div class="text-xs text-rose-500 p-4">Mermaid 渲染異常，請點擊「檢視語法」檢視原始碼。</div>`;
       }
     }
 
     // =========================================================================
-    // 6. TOP 10 TRENDS EXPLORER
+    // 7. INTERACTIVE STRATEGIC MATRICES
     // =========================================================================
-    function renderTrendSelector() {
-      const grid = document.getElementById('trend-selector-grid');
-      grid.innerHTML = TRENDS_DATA.map(t => {
-        const active = t.id === activeTrendId;
+    function renderMatrix(key) {
+      activeMatrixKey = key;
+      const box = document.getElementById('matrix-container');
+
+      document.querySelectorAll('.matrix-tab-btn').forEach(btn => {
+        if (btn.dataset.matrix === key) {
+          btn.className = 'matrix-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm';
+        } else {
+          btn.className = 'matrix-tab-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400';
+        }
+      });
+
+      if (key === 'vendors') {
+        box.innerHTML = `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[820px]">
+              <thead>
+                <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300">
+                  <th class="p-4 w-48">技術／供應商類別</th>
+                  <th class="p-4">代表平台與 2026 關鍵進展</th>
+                  <th class="p-4">核心優勢與適用場景</th>
+                  <th class="p-4">潛在風險與選型注意事項</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
+                ${VENDOR_MATRIX.map(v => `
+                  <tr class="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                    <td class="p-4 font-bold text-brand-700 dark:text-brand-300 align-top">${v.category}</td>
+                    <td class="p-4 text-slate-700 dark:text-slate-200 leading-relaxed align-top">${v.vendors}</td>
+                    <td class="p-4 text-slate-600 dark:text-slate-300 leading-relaxed align-top">${v.strengths}</td>
+                    <td class="p-4 text-rose-700/90 dark:text-rose-300/90 leading-relaxed align-top">${v.risks}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>`;
+      } else if (key === 'regulations') {
+        const badge = {
+          active: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300',
+          critical: 'bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300',
+          upcoming: 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300'
+        };
+        box.innerHTML = `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[820px]">
+              <thead>
+                <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300">
+                  <th class="p-4 w-56">法規與合規里程碑</th>
+                  <th class="p-4 w-44">生效日期</th>
+                  <th class="p-4">受影響之商業文件 AI 場景與強制義務</th>
+                  <th class="p-4">執法背景與風險脈絡</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
+                ${REGULATION_MATRIX.map(r => `
+                  <tr class="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                    <td class="p-4 font-bold text-slate-900 dark:text-white align-top">${r.milestone}</td>
+                    <td class="p-4 align-top"><span class="inline-block px-2.5 py-1 rounded-lg text-xs font-mono font-bold ${badge[r.status]}">${r.date}</span></td>
+                    <td class="p-4 text-slate-700 dark:text-slate-200 leading-relaxed align-top">${r.scope}</td>
+                    <td class="p-4 text-slate-600 dark:text-slate-300 leading-relaxed align-top">${r.context}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>`;
+      } else {
+        const pill = (txt) => {
+          if (txt.startsWith('失效')) return `<span class="inline-block px-2 py-0.5 rounded bg-rose-100 text-rose-800 dark:bg-rose-900/50 dark:text-rose-300 font-bold text-xs">${txt}</span>`;
+          if (txt.startsWith('可能') || txt.startsWith('多數') || txt === '不適用') return `<span class="inline-block px-2 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300 font-bold text-xs">${txt}</span>`;
+          return `<span class="inline-block px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 font-bold text-xs">${txt}</span>`;
+        };
+        box.innerHTML = `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[820px]">
+              <thead>
+                <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300">
+                  <th class="p-4 w-64">文件偽造與竄改情境</th>
+                  <th class="p-4 w-44">C2PA 內容憑證</th>
+                  <th class="p-4 w-44">AI 浮水印 (SynthID)</th>
+                  <th class="p-4">多層鑑識偵測 (ELA / 中繼資料 / 邏輯稽核)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
+                ${FRAUD_MATRIX.map(f => `
+                  <tr class="hover:bg-slate-50/70 dark:hover:bg-slate-800/40">
+                    <td class="p-4 font-bold text-slate-900 dark:text-white align-top">${f.scenario}</td>
+                    <td class="p-4 align-top">${pill(f.c2pa)}</td>
+                    <td class="p-4 align-top">${pill(f.watermark)}</td>
+                    <td class="p-4 text-emerald-800 dark:text-emerald-300 font-medium leading-relaxed align-top">${f.forensic}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>`;
+      }
+    }
+
+    // =========================================================================
+    // 8. INTERACTIVE 5-STEP PLAYBOOK CHECKLIST
+    // =========================================================================
+    function renderPlaybook() {
+      const list = document.getElementById('playbook-list');
+      list.innerHTML = PLAYBOOK_STEPS.map((item, idx) => {
+        const done = completedPlaybookSteps.has(idx);
         return `
-          <button type="button" onclick="selectTrend(${t.id})" class="text-left p-3 rounded-xl border transition-all ${
-            active
-              ? 'bg-brand-600 text-white border-brand-600 shadow-md shadow-brand-600/20'
-              : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-brand-400 dark:hover:border-brand-600'
+          <div onclick="togglePlaybookStep(${idx})" class="cursor-pointer rounded-2xl border p-5 sm:p-6 transition-all flex items-start gap-4 ${
+            done
+              ? 'bg-emerald-50/60 dark:bg-emerald-950/25 border-emerald-300 dark:border-emerald-800'
+              : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-brand-400'
           }">
-            <div class="text-[11px] font-mono font-bold ${active ? 'text-cyan-200' : 'text-brand-600 dark:text-brand-400'}">TREND ${String(t.id).padStart(2, '0')}</div>
-            <div class="text-xs sm:text-sm font-bold mt-0.5 line-clamp-1">${t.shortTitle}</div>
-          </button>
+            <div class="mt-0.5 w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 transition-colors ${
+              done
+                ? 'bg-emerald-500 border-emerald-500 text-white'
+                : 'border-slate-300 dark:border-slate-600'
+            }">
+              ${done ? '<i data-lucide="check" class="w-4 h-4"></i>' : ''}
+            </div>
+            <div class="flex-1 space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-mono text-xs font-bold text-brand-600 dark:text-brand-400">${item.step}</span>
+                <h3 class="text-base font-bold ${done ? 'line-through text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}">${item.title}</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.desc}</p>
+              <div class="inline-block pt-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+                檢核基準：${item.kpi}
+              </div>
+            </div>
+          </div>
         `;
       }).join('');
-    }
-
-    function selectTrend(id) {
-      activeTrendId = id;
-      renderTrendSelector();
-      renderTrendDetail();
-    }
-
-    function renderTrendDetail() {
-      const t = TRENDS_DATA.find(item => item.id === activeTrendId);
-      const panel = document.getElementById('trend-detail-panel');
-      if (!t) return;
-
-      panel.innerHTML = `
-        <div class="bg-gradient-to-r from-slate-900 to-brand-950 text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
-            <div class="flex items-center gap-2 mb-2">
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-cyan-500/20 text-cyan-200 border border-cyan-400/30">TREND ${String(t.id).padStart(2, '0')} / 10</span>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-white/15 text-white">${t.maturity}</span>
-            </div>
-            <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">${t.title}</h3>
-          </div>
-          <div class="flex items-center gap-2 shrink-0">
-            <button type="button" onclick="selectTrend(${t.id > 1 ? t.id - 1 : 10})" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition-colors" aria-label="上一個趨勢">
-              <i data-lucide="chevron-left" class="w-4 h-4"></i>
-            </button>
-            <button type="button" onclick="selectTrend(${t.id < 10 ? t.id + 1 : 1})" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 transition-colors" aria-label="下一個趨勢">
-              <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            </button>
-          </div>
-        </div>
-
-        <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <!-- Left 2 Cols -->
-          <div class="lg:col-span-2 space-y-5">
-            <div>
-              <h4 class="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-1.5">核心定義與主要驅動力</h4>
-              <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${t.definition}</p>
-              <p class="mt-2 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed"><strong>驅動力：</strong>${t.drivers}</p>
-            </div>
-
-            <div class="rounded-xl bg-brand-50/70 dark:bg-brand-950/40 border border-brand-200/70 dark:border-brand-800/60 p-4">
-              <div class="text-xs font-bold text-brand-700 dark:text-brand-300 flex items-center gap-1.5 mb-1.5">
-                <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
-                關鍵量化指標
-              </div>
-              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${t.metrics}</p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 p-4">
-                <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400 mb-1.5">台灣／亞太指標案例</div>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${t.twCase}</p>
-              </div>
-              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 p-4">
-                <div class="text-xs font-bold text-indigo-700 dark:text-indigo-400 mb-1.5">全球代表性案例</div>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${t.globalCase}</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right 1 Col -->
-          <div class="space-y-4">
-            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 p-4">
-              <div class="text-xs font-bold text-slate-800 dark:text-white flex items-center gap-1.5 mb-1.5">
-                <i data-lucide="telescope" class="w-4 h-4 text-brand-500"></i>
-                2027 展望
-              </div>
-              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${t.outlook}</p>
-            </div>
-
-            <div class="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/50 p-4">
-              <div class="text-xs font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5 mb-1.5">
-                <i data-lucide="check-square" class="w-4 h-4"></i>
-                企業可執行建議
-              </div>
-              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${t.action}</p>
-            </div>
-          </div>
-        </div>
-      `;
+      document.getElementById('playbook-progress-badge').textContent = `${completedPlaybookSteps.size} / ${PLAYBOOK_STEPS.length} 完成`;
       lucide.createIcons();
     }
 
-    // =========================================================================
-    // 7. INTERACTIVE COMPARISON MATRIX & MODAL
-    // =========================================================================
-    function renderMatrix() {
-      const search = document.getElementById('matrix-search').value.trim().toLowerCase();
-      const maturity = document.getElementById('matrix-maturity-filter').value;
-      const tbody = document.getElementById('matrix-tbody');
-
-      const filtered = TRENDS_DATA.filter(t => {
-        const matchMaturity = maturity === 'all' || t.maturity === maturity;
-        const textBlob = `${t.shortTitle} ${t.title} ${t.metrics} ${t.twCase} ${t.globalCase} ${t.outlook} ${t.action}`.toLowerCase();
-        const matchSearch = !search || textBlob.includes(search);
-        return matchMaturity && matchSearch;
-      });
-
-      if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="7" class="p-8 text-center text-slate-400">查無符合條件的趨勢項目</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = filtered.map(t => {
-        const checked = selectedCompareIds.includes(t.id);
-        return `
-          <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors">
-            <td class="p-3.5 text-center">
-              <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleCompareId(${t.id}, this)" class="w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500 cursor-pointer" />
-            </td>
-            <td class="p-3.5 font-bold text-slate-900 dark:text-white">
-              <button type="button" onclick="jumpToTrend(${t.id})" class="text-left hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
-                <span class="font-mono text-[11px] text-brand-600 dark:text-brand-400 block">#${String(t.id).padStart(2, '0')}</span>
-                ${t.shortTitle}
-              </button>
-            </td>
-            <td class="p-3.5">
-              <span class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold ${getMaturityBadgeClass(t.maturity)}">${t.maturity}</span>
-            </td>
-            <td class="p-3.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed max-w-xs">${t.metrics}</td>
-            <td class="p-3.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed max-w-[200px]">${t.twCase}</td>
-            <td class="p-3.5 text-xs text-slate-700 dark:text-slate-200 font-medium">${t.outlook}</td>
-            <td class="p-3.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed max-w-xs">${t.action}</td>
-          </tr>
-        `;
-      }).join('');
-    }
-
-    function jumpToTrend(id) {
-      selectTrend(id);
-      document.getElementById('top-trends').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function toggleCompareId(id, checkbox) {
-      if (checkbox.checked) {
-        if (selectedCompareIds.length >= 3) {
-          checkbox.checked = false;
-          showToast('最多同時選取 3 個趨勢進行並排比較');
-          return;
-        }
-        selectedCompareIds.push(id);
+    function togglePlaybookStep(idx) {
+      if (completedPlaybookSteps.has(idx)) {
+        completedPlaybookSteps.delete(idx);
       } else {
-        selectedCompareIds = selectedCompareIds.filter(item => item !== id);
+        completedPlaybookSteps.add(idx);
       }
-      document.getElementById('compare-count').textContent = selectedCompareIds.length;
-    }
-
-    function openCompareModal() {
-      if (selectedCompareIds.length < 2) {
-        showToast('請先在表格左側勾選至少 2 個趨勢進行比較');
-        return;
-      }
-      const items = selectedCompareIds.map(id => TRENDS_DATA.find(t => t.id === id));
-      const body = document.getElementById('compare-modal-body');
-
-      const rows = [
-        { label: '成熟度', key: 'maturity' },
-        { label: '核心定義', key: 'definition' },
-        { label: '主要驅動力', key: 'drivers' },
-        { label: '關鍵量化指標', key: 'metrics' },
-        { label: '台灣／亞太案例', key: 'twCase' },
-        { label: '全球案例', key: 'globalCase' },
-        { label: '2027 展望', key: 'outlook' },
-        { label: '可執行建議', key: 'action' }
-      ];
-
-      body.innerHTML = `
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse min-w-[640px]">
-            <thead>
-              <tr class="border-b border-slate-200 dark:border-slate-700">
-                <th class="p-3 w-32 text-xs font-bold text-slate-400 uppercase">比較維度</th>
-                ${items.map(t => `<th class="p-3 text-sm font-extrabold text-brand-700 dark:text-brand-300">#${t.id} ${t.shortTitle}</th>`).join('')}
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
-              ${rows.map(r => `
-                <tr>
-                  <td class="p-3 font-bold text-slate-700 dark:text-slate-300 bg-slate-50/70 dark:bg-slate-800/50 align-top">${r.label}</td>
-                  ${items.map(t => `<td class="p-3 text-slate-600 dark:text-slate-300 leading-relaxed align-top">${t[r.key]}</td>`).join('')}
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-      `;
-
-      document.getElementById('compare-modal').classList.remove('hidden');
+      renderPlaybook();
     }
 
     // =========================================================================
-    // 8. ROADMAP TABLE RENDERING
+    // 9. INITIALIZATION & EVENT BINDINGS
     // =========================================================================
-    function renderRoadmap(phaseFilter = 'all') {
-      const tbody = document.getElementById('roadmap-tbody');
-      const filtered = phaseFilter === 'all' ? ROADMAP_DATA : ROADMAP_DATA.filter(r => r.phase === phaseFilter);
-
-      const phaseBadge = {
-        '基礎與治理': 'bg-brand-100 text-brand-800 dark:bg-brand-900/50 dark:text-brand-300',
-        'Production': 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300',
-        'Scale': 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300'
-      };
-      const barColor = {
-        '基礎與治理': 'bg-brand-500',
-        'Production': 'bg-emerald-500',
-        'Scale': 'bg-indigo-500'
-      };
-
-      tbody.innerHTML = filtered.map(r => {
-        const leftPct = (r.startIdx / 15) * 100;
-        const widthPct = (r.span / 15) * 100;
-        return `
-          <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
-            <td class="p-4 whitespace-nowrap">
-              <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${phaseBadge[r.phase]}">${r.phase}</span>
-            </td>
-            <td class="p-4 font-semibold text-slate-900 dark:text-white">${r.task}</td>
-            <td class="p-4 font-mono text-xs text-slate-600 dark:text-slate-300 whitespace-nowrap">${r.start}</td>
-            <td class="p-4 text-xs text-slate-600 dark:text-slate-300 whitespace-nowrap">${r.duration}</td>
-            <td class="p-4 min-w-[220px]">
-              <div class="w-full h-3 rounded-full bg-slate-100 dark:bg-slate-800 relative overflow-hidden">
-                <div class="h-full rounded-full ${barColor[r.phase]} absolute top-0 transition-all duration-500" style="left: ${leftPct}%; width: ${widthPct}%;"></div>
-              </div>
-            </td>
-          </tr>
-        `;
-      }).join('');
-    }
-
-    // =========================================================================
-    // 9. REFERENCES & INITIALIZATION
-    // =========================================================================
-    function renderReferences() {
-      const ol = document.getElementById('refs-ol');
-      ol.innerHTML = REFERENCES_LIST.map(ref => `<li class="py-1 leading-relaxed">${ref}</li>`).join('');
-    }
-
     document.addEventListener('DOMContentLoaded', () => {
       lucide.createIcons();
 
       // Reading progress bar
       window.addEventListener('scroll', () => {
         const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-        document.getElementById('reading-progress').style.width = `${pct}%`;
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        document.getElementById('reading-progress').style.width = `${docH > 0 ? Math.min(100, (scrollTop / docH) * 100) : 0}%`;
       });
 
       // Theme toggle
       document.getElementById('theme-toggle').addEventListener('click', () => {
         document.documentElement.classList.toggle('dark');
         renderAllCharts();
-        renderMermaidDiagram(activeMermaidKey);
+        renderMermaid(activeMermaidKey);
       });
 
       // Mobile menu
       const mobileMenu = document.getElementById('mobile-menu');
-      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-      });
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-nav-link').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
-      // Chart tab switchers
+      // Chart view switchers
       document.querySelectorAll('.chart-tab-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const chartKey = btn.dataset.chart;
-          const view = btn.dataset.view;
-          chartViews[chartKey] = view;
-
-          // Update sibling styles
+          chartViews[chartKey] = btn.dataset.view;
           btn.parentElement.querySelectorAll('.chart-tab-btn').forEach(b => {
-            b.className = 'chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white';
+            b.className = 'chart-tab-btn px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-400';
           });
           btn.className = 'chart-tab-btn px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm';
           renderChart(chartKey);
         });
       });
 
-      // Mermaid tabs & code viewer
+      // FinOps Simulator events
+      document.getElementById('sim-pages').addEventListener('input', updateFinOpsSimulator);
+      document.getElementById('sim-complex').addEventListener('input', updateFinOpsSimulator);
+      document.querySelectorAll('.sim-tier-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          simTierPrice = Number(btn.dataset.tierPrice);
+          document.querySelectorAll('.sim-tier-btn').forEach(b => {
+            b.className = 'sim-tier-btn px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-slate-300 hover:bg-white/10 font-bold text-left';
+          });
+          btn.className = 'sim-tier-btn px-3 py-2.5 rounded-xl bg-cyan-500/25 border border-cyan-400 text-white font-bold text-left';
+          updateFinOpsSimulator();
+        });
+      });
+
+      // Mermaid tabs & code actions
       document.querySelectorAll('.mermaid-tab-btn').forEach(btn => {
-        btn.addEventListener('click', () => renderMermaidDiagram(btn.dataset.mermaid));
+        btn.addEventListener('click', () => renderMermaid(btn.dataset.mermaid));
       });
       document.getElementById('toggle-mermaid-code').addEventListener('click', () => {
         document.getElementById('mermaid-code-panel').classList.toggle('hidden');
       });
       document.getElementById('copy-mermaid-btn').addEventListener('click', () => {
-        copyTextToClipboard(MERMAID_DIAGRAMS[activeMermaidKey].code);
+        copyText(MERMAID_DIAGRAMS[activeMermaidKey].code);
       });
 
-      // Matrix search, filter & modal
-      document.getElementById('matrix-search').addEventListener('input', renderMatrix);
-      document.getElementById('matrix-maturity-filter').addEventListener('change', renderMatrix);
-      document.getElementById('open-compare-modal-btn').addEventListener('click', openCompareModal);
-      document.getElementById('close-compare-modal').addEventListener('click', () => {
-        document.getElementById('compare-modal').classList.add('hidden');
-      });
-      document.getElementById('compare-modal').addEventListener('click', (e) => {
-        if (e.target.id === 'compare-modal') {
-          document.getElementById('compare-modal').classList.add('hidden');
-        }
-      });
-
-      // Roadmap phase filters
-      document.querySelectorAll('.phase-filter-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.phase-filter-btn').forEach(b => {
-            b.className = 'phase-filter-btn px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-400';
-          });
-          btn.className = 'phase-filter-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-brand-700 dark:text-brand-300 shadow-sm';
-          renderRoadmap(btn.dataset.phase);
-        });
+      // Matrix tabs
+      document.querySelectorAll('.matrix-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => renderMatrix(btn.dataset.matrix));
       });
 
       // References accordion
+      document.getElementById('refs-ul').innerHTML = KEY_REFERENCES.map((r, i) => `<li class="py-1 leading-relaxed"><span class="font-mono text-brand-600 dark:text-brand-400 mr-1.5">[${String(i + 1).padStart(2, '0')}]</span>${r}</li>`).join('');
       document.getElementById('toggle-refs-btn').addEventListener('click', () => {
         document.getElementById('refs-list').classList.toggle('hidden');
         document.getElementById('refs-chevron').classList.toggle('rotate-180');
       });
 
-      // Initial render
+      // Initial Renders
       renderAllCharts();
-      renderMermaidDiagram('ecosystem');
-      renderTrendSelector();
+      updateFinOpsSimulator();
+      renderTrendTabs();
       renderTrendDetail();
-      renderMatrix();
-      renderRoadmap('all');
-      renderReferences();
+      renderMermaid('blueprint');
+      renderMatrix('vendors');
+      renderPlaybook();
     });
   </script>
 </body>
